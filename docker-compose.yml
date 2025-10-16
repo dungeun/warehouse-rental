@@ -31,7 +31,7 @@ services:
         condition: service_healthy
     environment:
       # Database
-      DATABASE_URL: postgresql://${POSTGRES_USER:-warehouseuser}:${POSTGRES_PASSWORD:-warehouse2024!}@10.88.0.38:5432/${POSTGRES_DB:-warehouse_rental}?schema=public
+      DATABASE_URL: postgresql://${POSTGRES_USER:-warehouseuser}:${POSTGRES_PASSWORD:-warehouse2024!}@postgres:5432/${POSTGRES_DB:-warehouse_rental}?schema=public
 
       # NextAuth
       NEXTAUTH_URL: ${NEXTAUTH_URL:-http://141.164.60.51:3000}
