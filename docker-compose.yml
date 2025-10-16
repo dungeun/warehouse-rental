@@ -31,9 +31,9 @@ services:
         condition: service_healthy
     environment:
       # Database
-      # Note: Using current container IP because podman-compose doesn't support fixed IPs or service name DNS
-      # This IP may change on container restart - check logs if connection fails
-      DATABASE_URL: postgresql://${POSTGRES_USER:-warehouseuser}:${POSTGRES_PASSWORD:-warehouse2024!}@10.88.0.61:5432/${POSTGRES_DB:-warehouse_rental}?schema=public
+      # Using host.containers.internal to access postgres via host's exposed port 5436
+      # This is stable and doesn't change on container restart
+      DATABASE_URL: postgresql://${POSTGRES_USER:-warehouseuser}:${POSTGRES_PASSWORD:-warehouse2024!}@host.containers.internal:5436/${POSTGRES_DB:-warehouse_rental}?schema=public
 
       # NextAuth
       NEXTAUTH_URL: ${NEXTAUTH_URL:-http://141.164.60.51:3000}
