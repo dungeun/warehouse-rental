@@ -20,7 +20,7 @@ services:
       retries: 5
     networks:
       warehouse-network:
-        ipv4_address: 10.89.0.10
+        ipv4_address: 10.90.0.10
 
   web:
     build:
@@ -32,8 +32,8 @@ services:
         condition: service_healthy
     environment:
       # Database
-      # Note: Using fixed IP (10.89.0.10) because podman-compose doesn't support service name DNS resolution
-      DATABASE_URL: postgresql://${POSTGRES_USER:-warehouseuser}:${POSTGRES_PASSWORD:-warehouse2024!}@10.89.0.10:5432/${POSTGRES_DB:-warehouse_rental}?schema=public
+      # Note: Using fixed IP (10.90.0.10) because podman-compose doesn't support service name DNS resolution
+      DATABASE_URL: postgresql://${POSTGRES_USER:-warehouseuser}:${POSTGRES_PASSWORD:-warehouse2024!}@10.90.0.10:5432/${POSTGRES_DB:-warehouse_rental}?schema=public
 
       # NextAuth
       NEXTAUTH_URL: ${NEXTAUTH_URL:-http://141.164.60.51:3000}
@@ -51,7 +51,7 @@ services:
       - "3010:3000"
     networks:
       warehouse-network:
-        ipv4_address: 10.89.0.20
+        ipv4_address: 10.90.0.20
 
 volumes:
   postgres_data:
@@ -62,4 +62,4 @@ networks:
     driver: bridge
     ipam:
       config:
-        - subnet: 10.89.0.0/16
+        - subnet: 10.90.0.0/16
