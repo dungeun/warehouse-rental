@@ -29,9 +29,8 @@ echo "Postgres is up - executing command"
 echo "Running migrations..."
 npx prisma migrate deploy
 
-# Seed database
-echo "Seeding database..."
-npx prisma db seed || echo "Seed already completed or failed"
+# Seed database skipped (use signup API instead)
+echo "Seed skipped - use /api/auth/signup to create accounts"
 
 # Start the application
 echo "Starting application..."

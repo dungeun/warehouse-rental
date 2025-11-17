@@ -11,60 +11,60 @@ export default function AboutPage() {
         subtitle="간편한 예약부터 24시간 자유로운 이용까지, 다락방창고의 모든 서비스를 안내해드립니다"
       />
 
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
-        {/* How to Use Section */}
-        <div className="mb-20">
-          <h2 className="text-3xl font-bold mb-8 text-center">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-24">
+        {/* How to Use Section - SOCAR 스타일 */}
+        <div className="mb-24">
+          <h2 className="text-4xl md:text-5xl font-bold mb-16 text-center">
             이용 절차
           </h2>
-          <div className="grid md:grid-cols-4 gap-6">
+          <div className="grid md:grid-cols-4 gap-8">
             {/* Step 1 */}
-            <Card className="text-center border-2 hover:border-primary/50 transition-all">
-              <CardContent className="pt-8 pb-8">
-                <div className="w-20 h-20 bg-primary text-primary-foreground rounded-full flex items-center justify-center text-3xl font-bold mx-auto mb-4">
+            <Card className="text-center border-0 shadow-lg hover:shadow-xl transition-all duration-300 hover:-translate-y-1 rounded-2xl">
+              <CardContent className="pt-10 pb-10">
+                <div className="w-24 h-24 bg-primary text-white rounded-full flex items-center justify-center text-4xl font-bold mx-auto mb-6">
                   1
                 </div>
-                <h3 className="text-xl font-bold mb-2">창고 선택</h3>
-                <p className="text-muted-foreground">
+                <h3 className="text-2xl font-bold mb-3">창고 선택</h3>
+                <p className="text-gray-600 leading-relaxed">
                   용도와 크기에 맞는 창고를 선택하세요
                 </p>
               </CardContent>
             </Card>
 
             {/* Step 2 */}
-            <Card className="text-center border-2 hover:border-primary/50 transition-all">
-              <CardContent className="pt-8 pb-8">
-                <div className="w-20 h-20 bg-primary text-primary-foreground rounded-full flex items-center justify-center text-3xl font-bold mx-auto mb-4">
+            <Card className="text-center border-0 shadow-lg hover:shadow-xl transition-all duration-300 hover:-translate-y-1 rounded-2xl">
+              <CardContent className="pt-10 pb-10">
+                <div className="w-24 h-24 bg-primary text-white rounded-full flex items-center justify-center text-4xl font-bold mx-auto mb-6">
                   2
                 </div>
-                <h3 className="text-xl font-bold mb-2">온라인 예약</h3>
-                <p className="text-muted-foreground">
+                <h3 className="text-2xl font-bold mb-3">온라인 예약</h3>
+                <p className="text-gray-600 leading-relaxed">
                   원하는 기간을 선택하고 예약하세요
                 </p>
               </CardContent>
             </Card>
 
             {/* Step 3 */}
-            <Card className="text-center border-2 hover:border-primary/50 transition-all">
-              <CardContent className="pt-8 pb-8">
-                <div className="w-20 h-20 bg-primary text-primary-foreground rounded-full flex items-center justify-center text-3xl font-bold mx-auto mb-4">
+            <Card className="text-center border-0 shadow-lg hover:shadow-xl transition-all duration-300 hover:-translate-y-1 rounded-2xl">
+              <CardContent className="pt-10 pb-10">
+                <div className="w-24 h-24 bg-primary text-white rounded-full flex items-center justify-center text-4xl font-bold mx-auto mb-6">
                   3
                 </div>
-                <h3 className="text-xl font-bold mb-2">결제 완료</h3>
-                <p className="text-muted-foreground">
+                <h3 className="text-2xl font-bold mb-3">결제 완료</h3>
+                <p className="text-gray-600 leading-relaxed">
                   카드 또는 계좌이체로 결제하세요
                 </p>
               </CardContent>
             </Card>
 
             {/* Step 4 */}
-            <Card className="text-center border-2 hover:border-primary/50 transition-all">
-              <CardContent className="pt-8 pb-8">
-                <div className="w-20 h-20 bg-primary text-primary-foreground rounded-full flex items-center justify-center text-3xl font-bold mx-auto mb-4">
+            <Card className="text-center border-0 shadow-lg hover:shadow-xl transition-all duration-300 hover:-translate-y-1 rounded-2xl">
+              <CardContent className="pt-10 pb-10">
+                <div className="w-24 h-24 bg-primary text-white rounded-full flex items-center justify-center text-4xl font-bold mx-auto mb-6">
                   4
                 </div>
-                <h3 className="text-xl font-bold mb-2">바로 이용</h3>
-                <p className="text-muted-foreground">
+                <h3 className="text-2xl font-bold mb-3">바로 이용</h3>
+                <p className="text-gray-600 leading-relaxed">
                   스마트 출입증으로 24시간 자유롭게
                 </p>
               </CardContent>
@@ -72,85 +72,145 @@ export default function AboutPage() {
           </div>
         </div>
 
-        {/* Features Section */}
-        <div className="mb-20">
-          <h2 className="text-3xl font-bold mb-8 text-center">
+        {/* Features Section - SOCAR 스타일 */}
+        <div className="mb-24">
+          <h2 className="text-4xl md:text-5xl font-bold mb-16 text-center">
             서비스 특징
           </h2>
           <div className="grid md:grid-cols-2 gap-8">
-            <Card className="border-2 hover:shadow-xl transition-all">
-              <CardContent className="p-8">
+            <Card className="border-0 shadow-lg hover:shadow-xl transition-all duration-300 rounded-2xl">
+              <CardContent className="p-10">
                 <h3 className="text-2xl font-bold mb-4 flex items-center">
                   <span className="text-primary mr-3">🔒</span>
                   철저한 보안
                 </h3>
-                <ul className="space-y-2 text-muted-foreground">
-                  <li>• CCTV 24시간 녹화</li>
-                  <li>• 스마트 출입 통제 시스템</li>
-                  <li>• 개인별 고유 출입증</li>
-                  <li>• 화재 감지 및 소화 시설</li>
-                  <li>• 정기 순회 점검</li>
+                <ul className="space-y-3 text-gray-600">
+                  <li className="flex items-start">
+                    <span className="text-primary mr-2 font-bold">•</span>
+                    <span>CCTV 24시간 녹화</span>
+                  </li>
+                  <li className="flex items-start">
+                    <span className="text-primary mr-2 font-bold">•</span>
+                    <span>스마트 출입 통제 시스템</span>
+                  </li>
+                  <li className="flex items-start">
+                    <span className="text-primary mr-2 font-bold">•</span>
+                    <span>개인별 고유 출입증</span>
+                  </li>
+                  <li className="flex items-start">
+                    <span className="text-primary mr-2 font-bold">•</span>
+                    <span>화재 감지 및 소화 시설</span>
+                  </li>
+                  <li className="flex items-start">
+                    <span className="text-primary mr-2 font-bold">•</span>
+                    <span>정기 순회 점검</span>
+                  </li>
                 </ul>
               </CardContent>
             </Card>
 
-            <Card className="border-2 hover:shadow-xl transition-all">
-              <CardContent className="p-8">
+            <Card className="border-0 shadow-lg hover:shadow-xl transition-all duration-300 rounded-2xl">
+              <CardContent className="p-10">
                 <h3 className="text-2xl font-bold mb-4 flex items-center">
                   <span className="text-primary mr-3">🌡️</span>
                   최적의 환경
                 </h3>
-                <ul className="space-y-2 text-muted-foreground">
-                  <li>• 항온항습 시설 (실내형)</li>
-                  <li>• 습도 및 온도 자동 조절</li>
-                  <li>• 청결한 보관 환경</li>
-                  <li>• 방충/방습 처리</li>
-                  <li>• 정기 청소 및 관리</li>
+                <ul className="space-y-3 text-gray-600">
+                  <li className="flex items-start">
+                    <span className="text-primary mr-2 font-bold">•</span>
+                    <span>항온항습 시설 (실내형)</span>
+                  </li>
+                  <li className="flex items-start">
+                    <span className="text-primary mr-2 font-bold">•</span>
+                    <span>습도 및 온도 자동 조절</span>
+                  </li>
+                  <li className="flex items-start">
+                    <span className="text-primary mr-2 font-bold">•</span>
+                    <span>청결한 보관 환경</span>
+                  </li>
+                  <li className="flex items-start">
+                    <span className="text-primary mr-2 font-bold">•</span>
+                    <span>방충/방습 처리</span>
+                  </li>
+                  <li className="flex items-start">
+                    <span className="text-primary mr-2 font-bold">•</span>
+                    <span>정기 청소 및 관리</span>
+                  </li>
                 </ul>
               </CardContent>
             </Card>
 
-            <Card className="border-2 hover:shadow-xl transition-all">
-              <CardContent className="p-8">
+            <Card className="border-0 shadow-lg hover:shadow-xl transition-all duration-300 rounded-2xl">
+              <CardContent className="p-10">
                 <h3 className="text-2xl font-bold mb-4 flex items-center">
                   <span className="text-primary mr-3">⏰</span>
                   24시간 이용
                 </h3>
-                <ul className="space-y-2 text-muted-foreground">
-                  <li>• 무인 운영 시스템</li>
-                  <li>• 원하는 시간에 자유 출입</li>
-                  <li>• 야간 이용 가능</li>
-                  <li>• 주말 및 공휴일 이용</li>
-                  <li>• 시간 제약 없음</li>
+                <ul className="space-y-3 text-gray-600">
+                  <li className="flex items-start">
+                    <span className="text-primary mr-2 font-bold">•</span>
+                    <span>무인 운영 시스템</span>
+                  </li>
+                  <li className="flex items-start">
+                    <span className="text-primary mr-2 font-bold">•</span>
+                    <span>원하는 시간에 자유 출입</span>
+                  </li>
+                  <li className="flex items-start">
+                    <span className="text-primary mr-2 font-bold">•</span>
+                    <span>야간 이용 가능</span>
+                  </li>
+                  <li className="flex items-start">
+                    <span className="text-primary mr-2 font-bold">•</span>
+                    <span>주말 및 공휴일 이용</span>
+                  </li>
+                  <li className="flex items-start">
+                    <span className="text-primary mr-2 font-bold">•</span>
+                    <span>시간 제약 없음</span>
+                  </li>
                 </ul>
               </CardContent>
             </Card>
 
-            <Card className="border-2 hover:shadow-xl transition-all">
-              <CardContent className="p-8">
+            <Card className="border-0 shadow-lg hover:shadow-xl transition-all duration-300 rounded-2xl">
+              <CardContent className="p-10">
                 <h3 className="text-2xl font-bold mb-4 flex items-center">
                   <span className="text-primary mr-3">💰</span>
                   합리적 가격
                 </h3>
-                <ul className="space-y-2 text-muted-foreground">
-                  <li>• 투명한 가격 정책</li>
-                  <li>• 장기 계약 할인</li>
-                  <li>• 추가 비용 없음</li>
-                  <li>• 다양한 결제 방법</li>
-                  <li>• 월 단위 계약 가능</li>
+                <ul className="space-y-3 text-gray-600">
+                  <li className="flex items-start">
+                    <span className="text-primary mr-2 font-bold">•</span>
+                    <span>투명한 가격 정책</span>
+                  </li>
+                  <li className="flex items-start">
+                    <span className="text-primary mr-2 font-bold">•</span>
+                    <span>장기 계약 할인</span>
+                  </li>
+                  <li className="flex items-start">
+                    <span className="text-primary mr-2 font-bold">•</span>
+                    <span>추가 비용 없음</span>
+                  </li>
+                  <li className="flex items-start">
+                    <span className="text-primary mr-2 font-bold">•</span>
+                    <span>다양한 결제 방법</span>
+                  </li>
+                  <li className="flex items-start">
+                    <span className="text-primary mr-2 font-bold">•</span>
+                    <span>월 단위 계약 가능</span>
+                  </li>
                 </ul>
               </CardContent>
             </Card>
           </div>
         </div>
 
-        {/* FAQ Section */}
-        <div className="mb-20">
-          <h2 className="text-3xl font-bold text-gray-900 mb-8 text-center">
+        {/* FAQ Section - SOCAR 스타일 */}
+        <div className="mb-24">
+          <h2 className="text-4xl md:text-5xl font-bold text-gray-900 mb-16 text-center">
             자주 묻는 질문
           </h2>
-          <div className="space-y-4 max-w-4xl mx-auto">
-            <details className="bg-white p-6 rounded-lg shadow">
+          <div className="space-y-6 max-w-4xl mx-auto">
+            <details className="bg-white p-8 rounded-2xl shadow-lg hover:shadow-xl transition-all duration-300">
               <summary className="font-semibold text-lg cursor-pointer">
                 최소 계약 기간은 어떻게 되나요?
               </summary>
@@ -160,7 +220,7 @@ export default function AboutPage() {
               </p>
             </details>
 
-            <details className="bg-white p-6 rounded-lg shadow">
+            <details className="bg-white p-8 rounded-2xl shadow-lg hover:shadow-xl transition-all duration-300">
               <summary className="font-semibold text-lg cursor-pointer">
                 보관할 수 있는 물품이 제한되나요?
               </summary>
@@ -170,7 +230,7 @@ export default function AboutPage() {
               </p>
             </details>
 
-            <details className="bg-white p-6 rounded-lg shadow">
+            <details className="bg-white p-8 rounded-2xl shadow-lg hover:shadow-xl transition-all duration-300">
               <summary className="font-semibold text-lg cursor-pointer">
                 계약 해지 및 환불은 어떻게 하나요?
               </summary>
@@ -180,7 +240,7 @@ export default function AboutPage() {
               </p>
             </details>
 
-            <details className="bg-white p-6 rounded-lg shadow">
+            <details className="bg-white p-8 rounded-2xl shadow-lg hover:shadow-xl transition-all duration-300">
               <summary className="font-semibold text-lg cursor-pointer">
                 보험은 어떻게 되나요?
               </summary>
@@ -190,7 +250,7 @@ export default function AboutPage() {
               </p>
             </details>
 
-            <details className="bg-white p-6 rounded-lg shadow">
+            <details className="bg-white p-8 rounded-2xl shadow-lg hover:shadow-xl transition-all duration-300">
               <summary className="font-semibold text-lg cursor-pointer">
                 짐 운반 서비스가 있나요?
               </summary>
@@ -200,7 +260,7 @@ export default function AboutPage() {
               </p>
             </details>
 
-            <details className="bg-white p-6 rounded-lg shadow">
+            <details className="bg-white p-8 rounded-2xl shadow-lg hover:shadow-xl transition-all duration-300">
               <summary className="font-semibold text-lg cursor-pointer">
                 크기 변경이 가능한가요?
               </summary>
@@ -212,29 +272,27 @@ export default function AboutPage() {
           </div>
         </div>
 
-        {/* Contact CTA */}
-        <Card className="bg-primary text-primary-foreground border-0">
-          <CardContent className="p-12 text-center">
-            <h2 className="text-3xl font-bold mb-4">
-              궁금한 점이 더 있으신가요?
-            </h2>
-            <p className="text-xl mb-8 opacity-90">
-              전화 또는 이메일로 언제든지 문의해주세요
-            </p>
-            <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              <Button asChild size="lg" variant="secondary">
-                <a href="tel:1588-0000">
-                  📞 1588-0000
-                </a>
-              </Button>
-              <Button asChild size="lg" variant="outline" className="bg-transparent border-primary-foreground text-primary-foreground hover:bg-primary-foreground hover:text-primary">
-                <a href="mailto:info@warehouse.com">
-                  📧 이메일 문의
-                </a>
-              </Button>
-            </div>
-          </CardContent>
-        </Card>
+        {/* Contact CTA - SOCAR 스타일 */}
+        <div className="bg-gradient-to-br from-gray-900 via-gray-800 to-gray-900 text-white rounded-3xl p-16 text-center">
+          <h2 className="text-4xl md:text-5xl font-bold mb-6">
+            궁금한 점이 더 있으신가요?
+          </h2>
+          <p className="text-xl md:text-2xl mb-12 text-white/80">
+            전화 또는 이메일로 언제든지 문의해주세요
+          </p>
+          <div className="flex flex-col sm:flex-row gap-6 justify-center">
+            <Button asChild size="lg" className="h-14 px-10 bg-primary hover:bg-primary/90 text-white font-semibold rounded-full text-lg">
+              <a href="tel:1588-0000">
+                📞 1588-0000
+              </a>
+            </Button>
+            <Button asChild size="lg" variant="outline" className="h-14 px-10 bg-transparent border-2 border-white text-white hover:bg-white/10 font-semibold rounded-full text-lg">
+              <a href="mailto:info@warehouse.com">
+                📧 이메일 문의
+              </a>
+            </Button>
+          </div>
+        </div>
       </div>
     </div>
   )

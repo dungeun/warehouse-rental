@@ -1,46 +1,91 @@
 'use client'
 
 import Link from 'next/link'
-import { useState } from 'react'
+import { useState, useEffect } from 'react'
 import { useSession, signOut } from 'next-auth/react'
 import { Button } from '@/components/ui/button'
+import Image from 'next/image'
+
+type SiteSettings = {
+  siteName: string
+  logoUrl: string | null
+}
 
 export default function Header() {
   const [isMenuOpen, setIsMenuOpen] = useState(false)
   const { data: session } = useSession()
+  const [settings, setSettings] = useState<SiteSettings>({
+    siteName: '창고 임대 서비스',
+    logoUrl: null,
+  })
+
+  useEffect(() => {
+    const fetchSettings = async () => {
+      try {
+        const response = await fetch('/api/settings/public')
+        if (response.ok) {
+          const data = await response.json()
+          setSettings({
+            siteName: data.siteName,
+            logoUrl: data.logoUrl,
+          })
+        }
+      } catch (error) {
+        console.error('Failed to fetch site settings:', error)
+      }
+    }
+
+    fetchSettings()
+  }, [])
 
   return (
-    <header className="bg-white shadow-sm sticky top-0 z-50">
+    <header className="bg-white/95 backdrop-blur-md shadow-sm sticky top-0 z-50">
       <nav className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="flex justify-between items-center h-16">
+        <div className="flex justify-between items-center h-20">
           {/* Logo */}
           <Link href="/" className="flex items-center">
-            <span className="text-2xl font-bold text-primary">다락방창고</span>
+            {settings.logoUrl ? (
+              <img
+                src={settings.logoUrl}
+                alt={settings.siteName}
+                className="h-12 object-contain"
+              />
+            ) : (
+              <span className="text-2xl md:text-3xl font-bold text-primary hover:text-primary/80 transition">
+                {settings.siteName}
+              </span>
+            )}
           </Link>
 
           {/* Desktop Navigation */}
-          <div className="hidden md:flex items-center space-x-6">
-            <Link href="/storage-sizes" className="text-gray-700 hover:text-primary transition font-medium">
+          <div className="hidden md:flex items-center space-x-8">
+            <Link href="/storage-sizes" className="text-gray-800 hover:text-primary transition-colors font-medium">
               보관 사이즈
             </Link>
-            <Link href="/about" className="text-gray-700 hover:text-primary transition font-medium">
+            <Link href="/reservation/availability" className="text-gray-800 hover:text-primary transition-colors font-medium">
+              예약 현황
+            </Link>
+            <Link href="/about" className="text-gray-800 hover:text-primary transition-colors font-medium">
               이용 안내
             </Link>
-            <Link href="/support" className="text-gray-700 hover:text-primary transition font-medium">
+            <Link href="/support" className="text-gray-800 hover:text-primary transition-colors font-medium">
               고객 지원
             </Link>
-            <Link href="/company" className="text-gray-700 hover:text-primary transition font-medium">
+            <Link href="/company" className="text-gray-800 hover:text-primary transition-colors font-medium">
               회사 소개
             </Link>
-            <Link href="/franchise" className="text-gray-700 hover:text-primary transition font-medium">
+            <Link href="/franchise" className="text-gray-800 hover:text-primary transition-colors font-medium">
               창업 문의
             </Link>
             <Link href="/reservation">
-              <Button>예약 문의</Button>
+              <Button className="rounded-full h-11 px-6 font-semibold">예약 문의</Button>
             </Link>
 
             {session ? (
               <>
+                <Link href="/my-reservations" className="text-gray-700 hover:text-primary transition font-medium">
+                  내 예약
+                </Link>
                 {session.user.role === 'ADMIN' && (
                   <Link href="/admin" className="text-gray-700 hover:text-blue-600 transition">
                     관리자
@@ -98,6 +143,13 @@ export default function Header() {
               보관 사이즈
             </Link>
             <Link
+              href="/reservation/availability"
+              className="block px-4 py-2 text-gray-700 hover:bg-gray-100 rounded font-medium"
+              onClick={() => setIsMenuOpen(false)}
+            >
+              예약 현황
+            </Link>
+            <Link
               href="/about"
               className="block px-4 py-2 text-gray-700 hover:bg-gray-100 rounded font-medium"
               onClick={() => setIsMenuOpen(false)}
@@ -133,6 +185,13 @@ export default function Header() {
 
             {session ? (
               <>
+                <Link
+                  href="/my-reservations"
+                  className="block px-4 py-2 text-gray-700 hover:bg-gray-100 rounded font-medium"
+                  onClick={() => setIsMenuOpen(false)}
+                >
+                  내 예약
+                </Link>
                 {session.user.role === 'ADMIN' && (
                   <Link
                     href="/admin"

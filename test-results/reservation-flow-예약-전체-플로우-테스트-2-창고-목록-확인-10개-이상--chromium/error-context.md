@@ -1,0 +1,114 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - navigation [ref=e3]:
+      - generic [ref=e4]:
+        - link "다락방창고" [ref=e5] [cursor=pointer]:
+          - /url: /
+          - generic [ref=e6]: 다락방창고
+        - generic [ref=e7]:
+          - link "보관 사이즈" [ref=e8] [cursor=pointer]:
+            - /url: /storage-sizes
+          - link "이용 안내" [ref=e9] [cursor=pointer]:
+            - /url: /about
+          - link "고객 지원" [ref=e10] [cursor=pointer]:
+            - /url: /support
+          - link "회사 소개" [ref=e11] [cursor=pointer]:
+            - /url: /company
+          - link "창업 문의" [ref=e12] [cursor=pointer]:
+            - /url: /franchise
+          - link "예약 문의" [ref=e13] [cursor=pointer]:
+            - /url: /reservation
+            - button "예약 문의" [ref=e14]
+          - link "로그인" [ref=e15] [cursor=pointer]:
+            - /url: /auth/signin
+            - button "로그인" [ref=e16]
+  - main [ref=e17]:
+    - generic [ref=e19]:
+      - generic [ref=e20]:
+        - generic [ref=e21]: 로그인
+        - generic [ref=e22]: 다락방창고에 오신 것을 환영합니다
+      - generic [ref=e24]:
+        - generic [ref=e26]:
+          - paragraph [ref=e27]: 🔑 테스트 계정으로 로그인
+          - generic [ref=e28]:
+            - button "👨‍💼 관리자" [ref=e29]
+            - button "👤 일반회원" [ref=e30]
+          - paragraph [ref=e31]: 클릭 한 번으로 바로 로그인됩니다
+        - generic [ref=e32]:
+          - button "카카오 로그인" [ref=e33]:
+            - img
+            - text: 카카오 로그인
+          - button "네이버 로그인" [ref=e34]:
+            - img
+            - text: 네이버 로그인
+        - generic [ref=e39]: 또는
+        - generic [ref=e40]:
+          - generic [ref=e41]:
+            - generic [ref=e42]: 이메일
+            - textbox "이메일" [ref=e43]:
+              - /placeholder: example@email.com
+          - generic [ref=e44]:
+            - generic [ref=e45]: 비밀번호
+            - textbox "비밀번호" [ref=e46]:
+              - /placeholder: ••••••••
+          - button "로그인" [ref=e47]
+        - generic [ref=e48]:
+          - text: 계정이 없으신가요?
+          - link "회원가입" [ref=e49] [cursor=pointer]:
+            - /url: /auth/signup
+        - link "홈으로 돌아가기" [ref=e51] [cursor=pointer]:
+          - /url: /
+  - contentinfo [ref=e52]:
+    - generic [ref=e53]:
+      - generic [ref=e54]:
+        - generic [ref=e55]:
+          - heading "다락방창고" [level=3] [ref=e56]
+          - paragraph [ref=e57]: 안전하고 편리한 창고 임대 서비스
+          - paragraph [ref=e58]:
+            - text: 24시간 무인 운영 시스템으로
+            - text: 언제든지 이용 가능합니다.
+        - generic [ref=e59]:
+          - heading "바로가기" [level=3] [ref=e60]
+          - list [ref=e61]:
+            - listitem [ref=e62]:
+              - link "지점/요금" [ref=e63] [cursor=pointer]:
+                - /url: /storage-units
+            - listitem [ref=e64]:
+              - link "이용안내" [ref=e65] [cursor=pointer]:
+                - /url: /about
+            - listitem [ref=e66]:
+              - link "회사소개" [ref=e67] [cursor=pointer]:
+                - /url: /company
+            - listitem [ref=e68]:
+              - link "예약하기" [ref=e69] [cursor=pointer]:
+                - /url: /reservation
+        - generic [ref=e70]:
+          - heading "고객센터" [level=3] [ref=e71]
+          - list [ref=e72]:
+            - listitem [ref=e73]:
+              - generic [ref=e74]: "전화: 1588-0000"
+            - listitem [ref=e75]:
+              - generic [ref=e76]: "이메일: info@warehouse.com"
+            - listitem [ref=e77]:
+              - generic [ref=e78]: "운영시간: 24시간 무인 운영"
+            - listitem [ref=e79]:
+              - generic [ref=e80]: "문의: 평일 09:00-18:00"
+        - generic [ref=e81]:
+          - heading "사업자정보" [level=3] [ref=e82]
+          - list [ref=e83]:
+            - listitem [ref=e84]: "상호: 다락방창고"
+            - listitem [ref=e85]: "대표: 홍길동"
+            - listitem [ref=e86]: "사업자번호: 000-00-00000"
+            - listitem [ref=e87]: "주소: 서울특별시 강남구"
+      - generic [ref=e88]:
+        - paragraph [ref=e89]: © 2024 다락방창고. All rights reserved.
+        - generic [ref=e90]:
+          - link "이용약관" [ref=e91] [cursor=pointer]:
+            - /url: /terms
+          - link "개인정보처리방침" [ref=e92] [cursor=pointer]:
+            - /url: /privacy
+  - alert [ref=e93]
+```

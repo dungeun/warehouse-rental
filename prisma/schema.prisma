@@ -70,6 +70,8 @@ enum Role {
 enum ReservationStatus {
   PENDING
   CONFIRMED
+  APPROVED
+  REJECTED
   CANCELLED
   COMPLETED
 }
@@ -135,12 +137,18 @@ model Reservation {
   paymentMethod String?           // e.g., "카드", "계좌이체"
   paymentDate   DateTime?
 
+  // 승인 정보
+  approvedAt    DateTime?
+  approvedBy    String?
+
   // 추가 정보
   purpose       String?           // 사용 목적
   notes         String?           // 특이사항
 
   createdAt     DateTime          @default(now())
   updatedAt     DateTime          @updatedAt
+
+  payment       Payment?
 
   @@index([userId])
   @@index([storageUnitId])
@@ -151,10 +159,20 @@ model SiteSettings {
   id                String   @id @default(cuid())
   siteName          String   @default("창고 임대 서비스")
   siteDescription   String?
+  logoUrl           String?  // 로고 이미지 URL
   contactEmail      String?
   contactPhone      String?
   address           String?
   businessHours     String?  // e.g., "24시간 무인 운영"
+
+  // SEO 정보
+  seoTitle          String?
+  seoDescription    String?
+  seoKeywords       String?
+
+  // 토스페이먼츠 API 키
+  tossClientKey     String?
+  tossSecretKey     String?
 
   // SNS Links
   facebookUrl       String?
@@ -189,4 +207,24 @@ model PriceTemplate {
 
   @@index([type])
   @@index([isActive])
+}
+
+model Payment {
+  id            String      @id @default(cuid())
+  reservationId String      @unique
+  reservation   Reservation @relation(fields: [reservationId], references: [id], onDelete: Cascade)
+
+  paymentKey    String      @unique // 토스페이먼츠 결제 키
+  amount        Int         // 결제 금액
+  method        String      // 결제 수단 (CARD, BANK_TRANSFER 등)
+  status        String      @default("COMPLETED") // COMPLETED, FAILED, CANCELLED
+
+  approvedAt    DateTime    // 결제 승인 시간
+  receiptUrl    String?     // 영수증 URL
+
+  createdAt     DateTime    @default(now())
+  updatedAt     DateTime    @updatedAt
+
+  @@index([reservationId])
+  @@index([paymentKey])
 }

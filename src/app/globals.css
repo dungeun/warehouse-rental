@@ -45,37 +45,39 @@
 
 :root {
   --radius: 0.75rem;
+  /* 쏘카 스타일 색상 팔레트 - 밝은 파란색 주 색상 */
   --background: oklch(0.985 0.002 240);
   --foreground: oklch(0.20 0.03 240);
   --card: oklch(1 0 0);
   --card-foreground: oklch(0.20 0.03 240);
   --popover: oklch(1 0 0);
   --popover-foreground: oklch(0.20 0.03 240);
-  --primary: oklch(0.38 0.12 250);
+  /* 쏘카 블루: #007FFF 변환 */
+  --primary: oklch(0.58 0.19 245);
   --primary-foreground: oklch(0.98 0.002 240);
   --secondary: oklch(0.94 0.015 240);
   --secondary-foreground: oklch(0.25 0.03 240);
   --muted: oklch(0.96 0.008 240);
   --muted-foreground: oklch(0.50 0.02 240);
-  --accent: oklch(0.92 0.02 240);
-  --accent-foreground: oklch(0.25 0.03 240);
+  --accent: oklch(0.58 0.19 245);
+  --accent-foreground: oklch(0.98 0.002 240);
   --destructive: oklch(0.577 0.245 27.325);
   --border: oklch(0.88 0.008 240);
   --input: oklch(0.90 0.008 240);
-  --ring: oklch(0.38 0.12 250);
-  --chart-1: oklch(0.38 0.12 250);
+  --ring: oklch(0.58 0.19 245);
+  --chart-1: oklch(0.58 0.19 245);
   --chart-2: oklch(0.55 0.15 220);
   --chart-3: oklch(0.60 0.12 270);
   --chart-4: oklch(0.65 0.18 190);
   --chart-5: oklch(0.70 0.15 210);
   --sidebar: oklch(0.97 0.008 240);
   --sidebar-foreground: oklch(0.25 0.03 240);
-  --sidebar-primary: oklch(0.38 0.12 250);
+  --sidebar-primary: oklch(0.58 0.19 245);
   --sidebar-primary-foreground: oklch(0.98 0.002 240);
   --sidebar-accent: oklch(0.92 0.02 240);
   --sidebar-accent-foreground: oklch(0.25 0.03 240);
   --sidebar-border: oklch(0.88 0.008 240);
-  --sidebar-ring: oklch(0.38 0.12 250);
+  --sidebar-ring: oklch(0.58 0.19 245);
 }
 
 .dark {

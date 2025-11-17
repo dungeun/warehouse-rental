@@ -7,23 +7,23 @@ export default function FranchisePage() {
   return (
     <div className="flex flex-col min-h-screen">
       {/* Hero Section */}
-      <section className="relative bg-gradient-to-br from-primary via-primary/90 to-primary/80 text-primary-foreground py-20">
-        <div className="absolute inset-0 bg-[url('/grid.svg')] opacity-10" />
+      <section className="relative min-h-[500px] flex items-center justify-center bg-gradient-to-br from-gray-900 via-gray-800 to-gray-900 text-white py-24">
+        <div className="absolute inset-0 bg-gradient-to-b from-transparent via-gray-900/50 to-gray-900" />
         <div className="container mx-auto px-4 relative z-10">
           <div className="max-w-3xl mx-auto text-center">
-            <Badge className="mb-4 bg-primary-foreground text-primary">창업 안내</Badge>
-            <h1 className="text-4xl md:text-5xl font-bold mb-6">
+            <Badge className="mb-6 text-sm px-6 py-2 bg-primary hover:bg-primary/90 text-white border-0">창업 안내</Badge>
+            <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold tracking-tight mb-6">
               다락방창고와 함께
               <br />
               안정적인 수익을 만드세요
             </h1>
-            <p className="text-lg opacity-90 mb-8">
+            <p className="text-lg md:text-xl text-white/80 max-w-3xl mx-auto leading-relaxed mb-8">
               10~20년 장기적으로 운영 가능한 셀프스토리지 사업
               <br />
               토지와 건물이 있다면 지금 바로 시작하세요
             </p>
             <Link href="/reservation">
-              <Button size="lg" variant="secondary" className="text-lg">
+              <Button size="lg" className="text-lg h-14 px-10 bg-primary hover:bg-primary/90 text-white font-semibold rounded-full">
                 창업 상담 신청
               </Button>
             </Link>
@@ -32,20 +32,20 @@ export default function FranchisePage() {
       </section>
 
       {/* 추천 대상 */}
-      <section className="py-20">
+      <section className="py-24">
         <div className="container mx-auto px-4">
-          <div className="text-center mb-12">
-            <h2 className="text-3xl md:text-4xl font-bold mb-4">
+          <div className="text-center mb-16">
+            <h2 className="text-4xl md:text-5xl font-bold mb-6">
               이런 분께 추천합니다
             </h2>
-            <p className="text-lg text-muted-foreground">
+            <p className="text-lg md:text-xl text-gray-600">
               다락방창고 창업으로 안정적인 부동산 수익을 만들어보세요
             </p>
           </div>
 
-          <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
-            <Card className="border-2 hover:border-primary/50 transition-all">
-              <CardContent className="p-6 text-center">
+          <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+            <Card className="border-0 shadow-lg hover:shadow-xl transition-all duration-300 hover:-translate-y-1 rounded-2xl">
+              <CardContent className="p-8 text-center">
                 <div className="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-4">
                   <svg className="w-8 h-8 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4" />
@@ -60,15 +60,15 @@ export default function FranchisePage() {
               </CardContent>
             </Card>
 
-            <Card className="border-2 hover:border-primary/50 transition-all">
-              <CardContent className="p-6 text-center">
+            <Card className="border-0 shadow-lg hover:shadow-xl transition-all duration-300 hover:-translate-y-1 rounded-2xl">
+              <CardContent className="p-8 text-center">
                 <div className="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-4">
                   <svg className="w-8 h-8 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
                   </svg>
                 </div>
-                <h3 className="text-xl font-bold mb-2">안정 수익 희망자</h3>
-                <p className="text-sm text-muted-foreground">
+                <h3 className="text-xl font-bold mb-3">안정 수익 희망자</h3>
+                <p className="text-sm text-gray-600">
                   노후에 꼬박꼬박
                   <br />
                   월세를 받고 싶은 분
@@ -76,15 +76,15 @@ export default function FranchisePage() {
               </CardContent>
             </Card>
 
-            <Card className="border-2 hover:border-primary/50 transition-all">
-              <CardContent className="p-6 text-center">
+            <Card className="border-0 shadow-lg hover:shadow-xl transition-all duration-300 hover:-translate-y-1 rounded-2xl">
+              <CardContent className="p-8 text-center">
                 <div className="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-4">
                   <svg className="w-8 h-8 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z" />
                   </svg>
                 </div>
-                <h3 className="text-xl font-bold mb-2">장기 운영 희망자</h3>
-                <p className="text-sm text-muted-foreground">
+                <h3 className="text-xl font-bold mb-3">장기 운영 희망자</h3>
+                <p className="text-sm text-gray-600">
                   10~20년 장기적으로
                   <br />
                   안정적으로 운영하고 싶은 분
@@ -92,15 +92,15 @@ export default function FranchisePage() {
               </CardContent>
             </Card>
 
-            <Card className="border-2 hover:border-primary/50 transition-all">
-              <CardContent className="p-6 text-center">
+            <Card className="border-0 shadow-lg hover:shadow-xl transition-all duration-300 hover:-translate-y-1 rounded-2xl">
+              <CardContent className="p-8 text-center">
                 <div className="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-4">
                   <svg className="w-8 h-8 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M21 13.255A23.931 23.931 0 0112 15c-3.183 0-6.22-.62-9-1.745M16 6V4a2 2 0 00-2-2h-4a2 2 0 00-2 2v2m4 6h.01M5 20h14a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
                   </svg>
                 </div>
-                <h3 className="text-xl font-bold mb-2">사업 모색 중</h3>
-                <p className="text-sm text-muted-foreground">
+                <h3 className="text-xl font-bold mb-3">사업 모색 중</h3>
+                <p className="text-sm text-gray-600">
                   자금은 있으나
                   <br />
                   뭘 해야 할지 고민하시는 분
@@ -112,21 +112,21 @@ export default function FranchisePage() {
       </section>
 
       {/* 사업 유형 */}
-      <section className="py-20 bg-muted/50">
+      <section className="py-24 bg-gray-50">
         <div className="container mx-auto px-4">
-          <div className="text-center mb-12">
-            <h2 className="text-3xl md:text-4xl font-bold mb-4">
+          <div className="text-center mb-16">
+            <h2 className="text-4xl md:text-5xl font-bold mb-6">
               사업 유형
             </h2>
-            <p className="text-lg text-muted-foreground">
+            <p className="text-lg md:text-xl text-gray-600">
               공간과 자본에 맞는 최적의 사업 모델을 선택하세요
             </p>
           </div>
 
           <div className="grid md:grid-cols-2 gap-8 max-w-5xl mx-auto">
             {/* 실내형 셀프스토리지 */}
-            <Card className="border-2 hover:shadow-xl transition-all">
-              <CardContent className="p-8">
+            <Card className="border-0 shadow-lg hover:shadow-xl transition-all duration-300 rounded-2xl">
+              <CardContent className="p-10">
                 <Badge className="mb-4">실내형</Badge>
                 <h3 className="text-2xl font-bold mb-4">실내형 셀프스토리지</h3>
                 <p className="text-muted-foreground mb-6">
@@ -175,8 +175,8 @@ export default function FranchisePage() {
             </Card>
 
             {/* 실외형 보관창고 */}
-            <Card className="border-2 hover:shadow-xl transition-all">
-              <CardContent className="p-8">
+            <Card className="border-0 shadow-lg hover:shadow-xl transition-all duration-300 rounded-2xl">
+              <CardContent className="p-10">
                 <Badge className="mb-4 bg-green-100 text-green-700">실외형</Badge>
                 <h3 className="text-2xl font-bold mb-4">실외형 보관창고</h3>
                 <p className="text-muted-foreground mb-6">
@@ -228,13 +228,13 @@ export default function FranchisePage() {
       </section>
 
       {/* 투자형 보관컨테이너 */}
-      <section className="py-20">
+      <section className="py-24">
         <div className="container mx-auto px-4 max-w-4xl">
-          <Card className="border-2 bg-gradient-to-br from-amber-50 to-orange-50">
-            <CardContent className="p-8 md:p-12">
-              <Badge className="mb-4 bg-amber-500 text-white">특별 프로그램</Badge>
-              <h2 className="text-3xl font-bold mb-4">투자형 보관컨테이너</h2>
-              <p className="text-lg text-muted-foreground mb-8">
+          <Card className="border-0 shadow-lg rounded-2xl bg-gradient-to-br from-amber-50 to-orange-50">
+            <CardContent className="p-12 md:p-16">
+              <Badge className="mb-6 bg-amber-500 hover:bg-amber-600 text-white px-6 py-2 border-0">특별 프로그램</Badge>
+              <h2 className="text-4xl md:text-5xl font-bold mb-6">투자형 보관컨테이너</h2>
+              <p className="text-lg md:text-xl text-gray-600 mb-8">
                 천만원으로 시작하는 새로운 부동산 비즈니스
               </p>
 
@@ -302,19 +302,19 @@ export default function FranchisePage() {
       </section>
 
       {/* 창업 컨설팅 절차 */}
-      <section className="py-20 bg-muted/50">
+      <section className="py-24 bg-gray-50">
         <div className="container mx-auto px-4">
-          <div className="text-center mb-12">
-            <h2 className="text-3xl md:text-4xl font-bold mb-4">
+          <div className="text-center mb-16">
+            <h2 className="text-4xl md:text-5xl font-bold mb-6">
               창업 컨설팅 진행 절차
             </h2>
-            <p className="text-lg text-muted-foreground">
+            <p className="text-lg md:text-xl text-gray-600">
               체계적인 창업 지원으로 성공적인 사업을 시작하세요
             </p>
           </div>
 
           <div className="max-w-4xl mx-auto">
-            <div className="grid md:grid-cols-4 gap-6">
+            <div className="grid md:grid-cols-4 gap-8">
               {[
                 { step: '1', title: '상담 신청', desc: '온라인 또는 전화로 창업 상담 신청' },
                 { step: '2', title: '현장 실사', desc: '건물 도면 제출 및 현장 방문 실사 진행' },
@@ -322,17 +322,17 @@ export default function FranchisePage() {
                 { step: '4', title: '계약 및 오픈', desc: '계약 체결 후 시공 및 운영 교육' }
               ].map((item, index) => (
                 <div key={index} className="text-center">
-                  <div className="w-16 h-16 bg-primary text-primary-foreground rounded-full flex items-center justify-center text-2xl font-bold mx-auto mb-4">
+                  <div className="w-20 h-20 bg-primary text-white rounded-full flex items-center justify-center text-3xl font-bold mx-auto mb-6">
                     {item.step}
                   </div>
-                  <h3 className="text-lg font-bold mb-2">{item.title}</h3>
-                  <p className="text-sm text-muted-foreground">{item.desc}</p>
+                  <h3 className="text-xl font-bold mb-3">{item.title}</h3>
+                  <p className="text-sm text-gray-600 leading-relaxed">{item.desc}</p>
                 </div>
               ))}
             </div>
 
-            <Card className="mt-12 border-2">
-              <CardContent className="p-6">
+            <Card className="mt-16 border-0 shadow-lg rounded-2xl">
+              <CardContent className="p-8">
                 <div className="flex items-start">
                   <div className="w-12 h-12 bg-amber-100 rounded-full flex items-center justify-center mr-4 flex-shrink-0">
                     <svg className="w-6 h-6 text-amber-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -354,24 +354,24 @@ export default function FranchisePage() {
       </section>
 
       {/* CTA Section */}
-      <section className="py-20 bg-primary text-primary-foreground">
+      <section className="py-24 bg-gradient-to-br from-gray-900 via-gray-800 to-gray-900 text-white">
         <div className="container mx-auto px-4 text-center">
-          <h2 className="text-3xl md:text-4xl font-bold mb-4">
+          <h2 className="text-4xl md:text-5xl font-bold mb-6">
             다락방창고와 함께 시작하세요
           </h2>
-          <p className="text-lg mb-8 opacity-90 max-w-2xl mx-auto">
+          <p className="text-xl md:text-2xl mb-12 text-white/80 max-w-2xl mx-auto leading-relaxed">
             10년 이상의 노하우와 체계적인 운영 시스템으로
             <br />
             성공적인 셀프스토리지 사업을 지원합니다
           </p>
-          <div className="flex flex-col sm:flex-row gap-4 justify-center">
+          <div className="flex flex-col sm:flex-row gap-6 justify-center">
             <Link href="/reservation">
-              <Button size="lg" variant="secondary" className="text-lg">
+              <Button size="lg" className="text-lg h-14 px-10 bg-primary hover:bg-primary/90 text-white font-semibold rounded-full">
                 창업 상담 신청
               </Button>
             </Link>
             <Link href="/support">
-              <Button size="lg" variant="outline" className="text-lg bg-transparent border-primary-foreground text-primary-foreground hover:bg-primary-foreground/10">
+              <Button size="lg" variant="outline" className="text-lg h-14 px-10 bg-transparent border-2 border-white text-white hover:bg-white/10 font-semibold rounded-full">
                 자주 묻는 질문
               </Button>
             </Link>

@@ -13,373 +13,186 @@ export default function StorageSizesPage() {
         subtitle="우체국 5호 박스를 기준으로 다양한 크기의 보관 공간을 제공합니다. 용도에 맞는 사이즈를 선택하세요"
       />
 
-      {/* Indoor Storage Sizes */}
-      <section id="indoor" className="py-20">
+      {/* Outdoor Storage Sizes - SOCAR 스타일 */}
+      <section id="outdoor" className="py-24 bg-gray-50">
         <div className="container mx-auto px-4">
-          <div className="text-center mb-12">
-            <Badge className="mb-4 bg-blue-100 text-blue-700">실내형</Badge>
-            <h2 className="text-3xl md:text-4xl font-bold mb-4">
-              실내형 보관 사이즈
-            </h2>
-            <p className="text-lg text-muted-foreground">
-              항온항습 시설이 갖춰진 깨끗한 실내 보관 공간
-            </p>
-          </div>
-
-          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
-            {/* A20 - Half */}
-            <Card className="border-2 hover:border-primary/50 transition-all">
-              <CardContent className="p-6">
-                <div className="flex items-center justify-between mb-4">
-                  <Badge variant="outline" className="text-lg px-3 py-1">A20</Badge>
-                  <span className="text-sm text-muted-foreground">하프형</span>
-                </div>
-                <div className="mb-4">
-                  <div className="text-3xl font-bold text-primary">0.4평</div>
-                  <div className="text-sm text-muted-foreground mt-1">1.1 × 1.1 × 1.1m</div>
-                </div>
-                <div className="mb-4 p-3 bg-muted rounded-lg">
-                  <p className="text-sm font-medium">우체국 5호: 10~12개</p>
-                </div>
-                <ul className="space-y-2 text-sm text-muted-foreground mb-6">
-                  <li className="flex items-start">
-                    <span className="mr-2">•</span>
-                    <span>1m 이하의 소형 물품</span>
-                  </li>
-                  <li className="flex items-start">
-                    <span className="mr-2">•</span>
-                    <span>박스 보관</span>
-                  </li>
-                  <li className="flex items-start">
-                    <span className="mr-2">•</span>
-                    <span>대학생 짐보관, 취미용품</span>
-                  </li>
-                </ul>
-                <Link href="/reservation">
-                  <Button className="w-full">예약 문의</Button>
-                </Link>
-              </CardContent>
-            </Card>
-
-            {/* A10 */}
-            <Card className="border-2 hover:border-primary/50 transition-all">
-              <CardContent className="p-6">
-                <div className="flex items-center justify-between mb-4">
-                  <Badge variant="outline" className="text-lg px-3 py-1">A10</Badge>
-                  <Badge className="bg-green-100 text-green-700">인기</Badge>
-                </div>
-                <div className="mb-4">
-                  <div className="text-3xl font-bold text-primary">0.4평</div>
-                  <div className="text-sm text-muted-foreground mt-1">1.1 × 1.1 × 2.2m</div>
-                </div>
-                <div className="mb-4 p-3 bg-muted rounded-lg">
-                  <p className="text-sm font-medium">우체국 5호: 24개</p>
-                </div>
-                <ul className="space-y-2 text-sm text-muted-foreground mb-6">
-                  <li className="flex items-start">
-                    <span className="mr-2">•</span>
-                    <span>자전거, 식탁(2인), 퀸 매트리스</span>
-                  </li>
-                  <li className="flex items-start">
-                    <span className="mr-2">•</span>
-                    <span>소형냉장고(폭 90cm 이하)</span>
-                  </li>
-                  <li className="flex items-start">
-                    <span className="mr-2">•</span>
-                    <span>원룸 이삿짐, 스몰비즈니스 창고</span>
-                  </li>
-                </ul>
-                <Link href="/reservation">
-                  <Button className="w-full">예약 문의</Button>
-                </Link>
-              </CardContent>
-            </Card>
-
-            {/* A07 */}
-            <Card className="border-2 hover:border-primary/50 transition-all">
-              <CardContent className="p-6">
-                <div className="flex items-center justify-between mb-4">
-                  <Badge variant="outline" className="text-lg px-3 py-1">A07</Badge>
-                  <span className="text-sm text-muted-foreground"></span>
-                </div>
-                <div className="mb-4">
-                  <div className="text-3xl font-bold text-primary">0.55평</div>
-                  <div className="text-sm text-muted-foreground mt-1">1.1 × 1.6 × 2.2m</div>
-                </div>
-                <div className="mb-4 p-3 bg-muted rounded-lg">
-                  <p className="text-sm font-medium">우체국 5호: 36개</p>
-                </div>
-                <ul className="space-y-2 text-sm text-muted-foreground mb-6">
-                  <li className="flex items-start">
-                    <span className="mr-2">•</span>
-                    <span>자전거, 식탁(4인), 킹 매트리스</span>
-                  </li>
-                  <li className="flex items-start">
-                    <span className="mr-2">•</span>
-                    <span>냉장고(폭 90cm 이하)</span>
-                  </li>
-                  <li className="flex items-start">
-                    <span className="mr-2">•</span>
-                    <span>원룸 이삿짐, 비즈니스 창고</span>
-                  </li>
-                </ul>
-                <Link href="/reservation">
-                  <Button className="w-full">예약 문의</Button>
-                </Link>
-              </CardContent>
-            </Card>
-
-            {/* A05 */}
-            <Card className="border-2 hover:border-primary/50 transition-all">
-              <CardContent className="p-6">
-                <div className="flex items-center justify-between mb-4">
-                  <Badge variant="outline" className="text-lg px-3 py-1">A05</Badge>
-                  <Badge className="bg-green-100 text-green-700">추천</Badge>
-                </div>
-                <div className="mb-4">
-                  <div className="text-3xl font-bold text-primary">0.8평</div>
-                  <div className="text-sm text-muted-foreground mt-1">1.1 × 2.2 × 2.2m</div>
-                </div>
-                <div className="mb-4 p-3 bg-muted rounded-lg">
-                  <p className="text-sm font-medium">우체국 5호: 60개</p>
-                </div>
-                <ul className="space-y-2 text-sm text-muted-foreground mb-6">
-                  <li className="flex items-start">
-                    <span className="mr-2">•</span>
-                    <span>가전제품, 킹 매트리스</span>
-                  </li>
-                  <li className="flex items-start">
-                    <span className="mr-2">•</span>
-                    <span>냉장고(폭 90cm 이하)</span>
-                  </li>
-                  <li className="flex items-start">
-                    <span className="mr-2">•</span>
-                    <span>1톤 트럭 분량의 물건 보관</span>
-                  </li>
-                </ul>
-                <Link href="/reservation">
-                  <Button className="w-full">예약 문의</Button>
-                </Link>
-              </CardContent>
-            </Card>
-
-            {/* A04 */}
-            <Card className="border-2 hover:border-primary/50 transition-all">
-              <CardContent className="p-6">
-                <div className="flex items-center justify-between mb-4">
-                  <Badge variant="outline" className="text-lg px-3 py-1">A04</Badge>
-                  <span className="text-sm text-muted-foreground">대형</span>
-                </div>
-                <div className="mb-4">
-                  <div className="text-3xl font-bold text-primary">1.0평</div>
-                  <div className="text-sm text-muted-foreground mt-1">1.5 × 2.4 × 2.3m</div>
-                </div>
-                <div className="mb-4 p-3 bg-muted rounded-lg">
-                  <p className="text-sm font-medium">우체국 5호: 70개</p>
-                </div>
-                <ul className="space-y-2 text-sm text-muted-foreground mb-6">
-                  <li className="flex items-start">
-                    <span className="mr-2">•</span>
-                    <span>가전제품, 대형 가구</span>
-                  </li>
-                  <li className="flex items-start">
-                    <span className="mr-2">•</span>
-                    <span>냉장고(폭 90cm 이하)</span>
-                  </li>
-                  <li className="flex items-start">
-                    <span className="mr-2">•</span>
-                    <span>1톤 트럭 이상의 물건 보관</span>
-                  </li>
-                </ul>
-                <Link href="/reservation">
-                  <Button className="w-full">예약 문의</Button>
-                </Link>
-              </CardContent>
-            </Card>
-          </div>
-        </div>
-      </section>
-
-      {/* Outdoor Storage Sizes */}
-      <section id="outdoor" className="py-20 bg-muted/50">
-        <div className="container mx-auto px-4">
-          <div className="text-center mb-12">
-            <Badge className="mb-4 bg-green-100 text-green-700">실외형</Badge>
-            <h2 className="text-3xl md:text-4xl font-bold mb-4">
+          <div className="text-center mb-20">
+            <Badge className="mb-6 bg-primary text-white border-0 px-6 py-2">실외형</Badge>
+            <h2 className="text-4xl md:text-5xl font-bold mb-6">
               실외형 보관 사이즈
             </h2>
-            <p className="text-lg text-muted-foreground">
+            <p className="text-lg md:text-xl text-gray-600">
               특허 디자인 컨테이너로 경제적인 대형 물품 보관
             </p>
           </div>
 
-          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
             {/* A10 Outdoor */}
-            <Card className="border-2 hover:border-primary/50 transition-all">
-              <CardContent className="p-6">
-                <div className="flex items-center justify-between mb-4">
-                  <Badge variant="outline" className="text-lg px-3 py-1">A10</Badge>
-                  <Badge className="bg-green-100 text-green-700">인기</Badge>
+            <Card className="border-0 shadow-lg hover:shadow-xl transition-all duration-300 hover:-translate-y-1 rounded-2xl">
+              <CardContent className="p-8">
+                <div className="flex items-center justify-between mb-6">
+                  <Badge variant="outline" className="text-lg px-4 py-1.5 border-2">A10</Badge>
+                  <Badge className="bg-primary/10 text-primary border-0">인기</Badge>
                 </div>
-                <div className="mb-4">
-                  <div className="text-3xl font-bold text-primary">0.4평</div>
-                  <div className="text-sm text-muted-foreground mt-1">1.1 × 1.1 × 2.3m</div>
+                <div className="mb-6">
+                  <div className="text-4xl font-bold text-primary mb-2">0.4평</div>
+                  <div className="text-sm text-gray-500">1.1 × 1.1 × 2.3m</div>
                 </div>
-                <div className="mb-4 p-3 bg-muted rounded-lg">
-                  <p className="text-sm font-medium">우체국 5호: 24개</p>
+                <div className="mb-6 p-4 bg-primary/5 rounded-xl">
+                  <p className="text-sm font-semibold text-gray-900">우체국 5호: 24개</p>
                 </div>
-                <ul className="space-y-2 text-sm text-muted-foreground mb-6">
+                <ul className="space-y-3 text-sm text-gray-600 mb-8">
                   <li className="flex items-start">
-                    <span className="mr-2">•</span>
+                    <span className="text-primary mr-2 font-bold">•</span>
                     <span>자전거, 식탁(2인), 퀸 매트리스</span>
                   </li>
                   <li className="flex items-start">
-                    <span className="mr-2">•</span>
+                    <span className="text-primary mr-2 font-bold">•</span>
                     <span>소형냉장고(폭 90cm 이하)</span>
                   </li>
                   <li className="flex items-start">
-                    <span className="mr-2">•</span>
+                    <span className="text-primary mr-2 font-bold">•</span>
                     <span>스몰비즈니스 창고</span>
                   </li>
                 </ul>
                 <Link href="/reservation">
-                  <Button className="w-full">예약 문의</Button>
+                  <Button className="w-full h-12 rounded-full font-semibold">예약 문의</Button>
                 </Link>
               </CardContent>
             </Card>
 
             {/* A05 Outdoor */}
-            <Card className="border-2 hover:border-primary/50 transition-all">
-              <CardContent className="p-6">
-                <div className="flex items-center justify-between mb-4">
-                  <Badge variant="outline" className="text-lg px-3 py-1">A05</Badge>
-                  <Badge className="bg-green-100 text-green-700">추천</Badge>
+            <Card className="border-0 shadow-lg hover:shadow-xl transition-all duration-300 hover:-translate-y-1 rounded-2xl">
+              <CardContent className="p-8">
+                <div className="flex items-center justify-between mb-6">
+                  <Badge variant="outline" className="text-lg px-4 py-1.5 border-2">A05</Badge>
+                  <Badge className="bg-primary/10 text-primary border-0">추천</Badge>
                 </div>
-                <div className="mb-4">
-                  <div className="text-3xl font-bold text-primary">0.8평</div>
-                  <div className="text-sm text-muted-foreground mt-1">1.1 × 2.3 × 2.3m</div>
+                <div className="mb-6">
+                  <div className="text-4xl font-bold text-primary mb-2">0.8평</div>
+                  <div className="text-sm text-gray-500">1.1 × 2.3 × 2.3m</div>
                 </div>
-                <div className="mb-4 p-3 bg-muted rounded-lg">
-                  <p className="text-sm font-medium">우체국 5호: 60개</p>
+                <div className="mb-6 p-4 bg-primary/5 rounded-xl">
+                  <p className="text-sm font-semibold text-gray-900">우체국 5호: 60개</p>
                 </div>
-                <ul className="space-y-2 text-sm text-muted-foreground mb-6">
+                <ul className="space-y-3 text-sm text-gray-600 mb-8">
                   <li className="flex items-start">
-                    <span className="mr-2">•</span>
+                    <span className="text-primary mr-2 font-bold">•</span>
                     <span>킹 매트리스, 가전제품</span>
                   </li>
                   <li className="flex items-start">
-                    <span className="mr-2">•</span>
+                    <span className="text-primary mr-2 font-bold">•</span>
                     <span>냉장고(폭 90cm 이하)</span>
                   </li>
                   <li className="flex items-start">
-                    <span className="mr-2">•</span>
+                    <span className="text-primary mr-2 font-bold">•</span>
                     <span>1톤 트럭 분량의 물건 보관</span>
                   </li>
                 </ul>
                 <Link href="/reservation">
-                  <Button className="w-full">예약 문의</Button>
+                  <Button className="w-full h-12 rounded-full font-semibold">예약 문의</Button>
                 </Link>
               </CardContent>
             </Card>
 
             {/* A03 */}
-            <Card className="border-2 hover:border-primary/50 transition-all">
-              <CardContent className="p-6">
-                <div className="flex items-center justify-between mb-4">
-                  <Badge variant="outline" className="text-lg px-3 py-1">A03</Badge>
-                  <span className="text-sm text-muted-foreground">중형</span>
+            <Card className="border-0 shadow-lg hover:shadow-xl transition-all duration-300 hover:-translate-y-1 rounded-2xl">
+              <CardContent className="p-8">
+                <div className="flex items-center justify-between mb-6">
+                  <Badge variant="outline" className="text-lg px-4 py-1.5 border-2">A03</Badge>
+                  <span className="text-sm text-gray-500">중형</span>
                 </div>
-                <div className="mb-4">
-                  <div className="text-3xl font-bold text-primary">1.3평</div>
-                  <div className="text-sm text-muted-foreground mt-1">1.9 × 2.3 × 2.3m</div>
+                <div className="mb-6">
+                  <div className="text-4xl font-bold text-primary mb-2">1.3평</div>
+                  <div className="text-sm text-gray-500">1.9 × 2.3 × 2.3m</div>
                 </div>
-                <div className="mb-4 p-3 bg-muted rounded-lg">
-                  <p className="text-sm font-medium">우체국 5호: 120개</p>
+                <div className="mb-6 p-4 bg-primary/5 rounded-xl">
+                  <p className="text-sm font-semibold text-gray-900">우체국 5호: 120개</p>
                 </div>
-                <ul className="space-y-2 text-sm text-muted-foreground mb-6">
+                <ul className="space-y-3 text-sm text-gray-600 mb-8">
                   <li className="flex items-start">
-                    <span className="mr-2">•</span>
+                    <span className="text-primary mr-2 font-bold">•</span>
                     <span>대형냉장고, 김치냉장고</span>
                   </li>
                   <li className="flex items-start">
-                    <span className="mr-2">•</span>
+                    <span className="text-primary mr-2 font-bold">•</span>
                     <span>옷장, 소파, 대형 가구</span>
                   </li>
                   <li className="flex items-start">
-                    <span className="mr-2">•</span>
+                    <span className="text-primary mr-2 font-bold">•</span>
                     <span>1톤 트럭 이상 분량</span>
                   </li>
                 </ul>
                 <Link href="/reservation">
-                  <Button className="w-full">예약 문의</Button>
+                  <Button className="w-full h-12 rounded-full font-semibold">예약 문의</Button>
                 </Link>
               </CardContent>
             </Card>
 
             {/* A02 */}
-            <Card className="border-2 hover:border-primary/50 transition-all">
-              <CardContent className="p-6">
-                <div className="flex items-center justify-between mb-4">
-                  <Badge variant="outline" className="text-lg px-3 py-1">A02</Badge>
-                  <span className="text-sm text-muted-foreground">대형</span>
+            <Card className="border-0 shadow-lg hover:shadow-xl transition-all duration-300 hover:-translate-y-1 rounded-2xl">
+              <CardContent className="p-8">
+                <div className="flex items-center justify-between mb-6">
+                  <Badge variant="outline" className="text-lg px-4 py-1.5 border-2">A02</Badge>
+                  <span className="text-sm text-gray-500">대형</span>
                 </div>
-                <div className="mb-4">
-                  <div className="text-3xl font-bold text-primary">2.0평</div>
-                  <div className="text-sm text-muted-foreground mt-1">3.0 × 2.3 × 2.3m</div>
+                <div className="mb-6">
+                  <div className="text-4xl font-bold text-primary mb-2">2.0평</div>
+                  <div className="text-sm text-gray-500">3.0 × 2.3 × 2.3m</div>
                 </div>
-                <div className="mb-4 p-3 bg-muted rounded-lg">
-                  <p className="text-sm font-medium">우체국 5호: 150개</p>
+                <div className="mb-6 p-4 bg-primary/5 rounded-xl">
+                  <p className="text-sm font-semibold text-gray-900">우체국 5호: 150개</p>
                 </div>
-                <ul className="space-y-2 text-sm text-muted-foreground mb-6">
+                <ul className="space-y-3 text-sm text-gray-600 mb-8">
                   <li className="flex items-start">
-                    <span className="mr-2">•</span>
+                    <span className="text-primary mr-2 font-bold">•</span>
                     <span>대형 가구, 모든 가전제품</span>
                   </li>
                   <li className="flex items-start">
-                    <span className="mr-2">•</span>
+                    <span className="text-primary mr-2 font-bold">•</span>
                     <span>대형냉장고, 김치냉장고</span>
                   </li>
                   <li className="flex items-start">
-                    <span className="mr-2">•</span>
+                    <span className="text-primary mr-2 font-bold">•</span>
                     <span>2.5톤 트럭 한 대분 보관</span>
                   </li>
                 </ul>
                 <Link href="/reservation">
-                  <Button className="w-full">예약 문의</Button>
+                  <Button className="w-full h-12 rounded-full font-semibold">예약 문의</Button>
                 </Link>
               </CardContent>
             </Card>
 
             {/* A01 */}
-            <Card className="border-2 hover:border-primary/50 transition-all">
-              <CardContent className="p-6">
-                <div className="flex items-center justify-between mb-4">
-                  <Badge variant="outline" className="text-lg px-3 py-1">A01</Badge>
-                  <span className="text-sm text-muted-foreground">특대형</span>
+            <Card className="border-0 shadow-lg hover:shadow-xl transition-all duration-300 hover:-translate-y-1 rounded-2xl">
+              <CardContent className="p-8">
+                <div className="flex items-center justify-between mb-6">
+                  <Badge variant="outline" className="text-lg px-4 py-1.5 border-2">A01</Badge>
+                  <span className="text-sm text-gray-500">특대형</span>
                 </div>
-                <div className="mb-4">
-                  <div className="text-3xl font-bold text-primary">4.1평</div>
-                  <div className="text-sm text-muted-foreground mt-1">6.0 × 2.3 × 2.3m</div>
+                <div className="mb-6">
+                  <div className="text-4xl font-bold text-primary mb-2">4.1평</div>
+                  <div className="text-sm text-gray-500">6.0 × 2.3 × 2.3m</div>
                 </div>
-                <div className="mb-4 p-3 bg-muted rounded-lg">
-                  <p className="text-sm font-medium">우체국 5호: 300개</p>
+                <div className="mb-6 p-4 bg-primary/5 rounded-xl">
+                  <p className="text-sm font-semibold text-gray-900">우체국 5호: 300개</p>
                 </div>
-                <ul className="space-y-2 text-sm text-muted-foreground mb-6">
+                <ul className="space-y-3 text-sm text-gray-600 mb-8">
                   <li className="flex items-start">
-                    <span className="mr-2">•</span>
+                    <span className="text-primary mr-2 font-bold">•</span>
                     <span>아파트 이삿짐</span>
                   </li>
                   <li className="flex items-start">
-                    <span className="mr-2">•</span>
+                    <span className="text-primary mr-2 font-bold">•</span>
                     <span>대형 비즈니스 창고</span>
                   </li>
                   <li className="flex items-start">
-                    <span className="mr-2">•</span>
+                    <span className="text-primary mr-2 font-bold">•</span>
                     <span>5톤 탑차 한 대분 보관</span>
                   </li>
                 </ul>
                 <Link href="/reservation">
-                  <Button className="w-full">예약 문의</Button>
+                  <Button className="w-full h-12 rounded-full font-semibold">예약 문의</Button>
                 </Link>
               </CardContent>
             </Card>
@@ -387,19 +200,19 @@ export default function StorageSizesPage() {
         </div>
       </section>
 
-      {/* CTA Section */}
-      <section className="py-20 bg-primary text-primary-foreground">
+      {/* CTA Section - SOCAR 스타일 */}
+      <section className="py-24 bg-gradient-to-br from-gray-900 via-gray-800 to-gray-900 text-white">
         <div className="container mx-auto px-4 text-center">
-          <h2 className="text-3xl md:text-4xl font-bold mb-4">
+          <h2 className="text-4xl md:text-5xl font-bold mb-6">
             어떤 사이즈가 필요하신가요?
           </h2>
-          <p className="text-lg mb-8 opacity-90 max-w-2xl mx-auto">
+          <p className="text-xl md:text-2xl mb-12 text-white/80 max-w-3xl mx-auto leading-relaxed">
             보관할 물품의 양과 크기에 맞는 창고를 선택하세요
             <br />
             궁금한 점이 있으시면 언제든지 문의해 주세요
           </p>
           <Link href="/reservation">
-            <Button size="lg" variant="secondary" className="text-lg">
+            <Button size="lg" className="text-lg h-14 px-10 bg-primary hover:bg-primary/90 text-white font-semibold rounded-full">
               예약 문의하기
             </Button>
           </Link>

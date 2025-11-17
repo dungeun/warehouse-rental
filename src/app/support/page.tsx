@@ -19,11 +19,11 @@ export default function SupportPage() {
       />
 
       {/* FAQ Section */}
-      <section className="py-20">
+      <section className="py-24">
         <div className="container mx-auto px-4 max-w-4xl">
-          <Accordion type="single" collapsible className="space-y-4">
+          <Accordion type="single" collapsible className="space-y-6">
             {/* 보안 문제 */}
-            <AccordionItem value="item-1" className="border rounded-lg px-6">
+            <AccordionItem value="item-1" className="bg-white border-0 rounded-2xl px-8 py-2 shadow-lg hover:shadow-xl transition-all duration-300">
               <AccordionTrigger className="text-lg font-semibold hover:no-underline">
                 Q1. 보안은 어떻게 관리되나요?
               </AccordionTrigger>
@@ -39,7 +39,7 @@ export default function SupportPage() {
             </AccordionItem>
 
             {/* 입출고 */}
-            <AccordionItem value="item-2" className="border rounded-lg px-6">
+            <AccordionItem value="item-2" className="bg-white border-0 rounded-2xl px-8 py-2 shadow-lg hover:shadow-xl transition-all duration-300">
               <AccordionTrigger className="text-lg font-semibold hover:no-underline">
                 Q2. 물품 입출고는 어떻게 하나요?
               </AccordionTrigger>
@@ -50,7 +50,7 @@ export default function SupportPage() {
             </AccordionItem>
 
             {/* 추천 보관 물품 */}
-            <AccordionItem value="item-3" className="border rounded-lg px-6">
+            <AccordionItem value="item-3" className="bg-white border-0 rounded-2xl px-8 py-2 shadow-lg hover:shadow-xl transition-all duration-300">
               <AccordionTrigger className="text-lg font-semibold hover:no-underline">
                 Q3. 어떤 물품을 보관하면 좋나요?
               </AccordionTrigger>
@@ -79,7 +79,7 @@ export default function SupportPage() {
             </AccordionItem>
 
             {/* 상담 및 견적 */}
-            <AccordionItem value="item-4" className="border rounded-lg px-6">
+            <AccordionItem value="item-4" className="bg-white border-0 rounded-2xl px-8 py-2 shadow-lg hover:shadow-xl transition-all duration-300">
               <AccordionTrigger className="text-lg font-semibold hover:no-underline">
                 Q4. 상담 및 견적은 어떻게 받나요?
               </AccordionTrigger>
@@ -95,7 +95,7 @@ export default function SupportPage() {
             </AccordionItem>
 
             {/* 현장 견학 */}
-            <AccordionItem value="item-5" className="border rounded-lg px-6">
+            <AccordionItem value="item-5" className="bg-white border-0 rounded-2xl px-8 py-2 shadow-lg hover:shadow-xl transition-all duration-300">
               <AccordionTrigger className="text-lg font-semibold hover:no-underline">
                 Q5. 현장 견학은 가능한가요?
               </AccordionTrigger>
@@ -106,7 +106,7 @@ export default function SupportPage() {
             </AccordionItem>
 
             {/* 온도 관리 */}
-            <AccordionItem value="item-6" className="border rounded-lg px-6">
+            <AccordionItem value="item-6" className="bg-white border-0 rounded-2xl px-8 py-2 shadow-lg hover:shadow-xl transition-all duration-300">
               <AccordionTrigger className="text-lg font-semibold hover:no-underline">
                 Q6. 여름철 온도 관리는 어떻게 되나요?
               </AccordionTrigger>
@@ -117,7 +117,7 @@ export default function SupportPage() {
             </AccordionItem>
 
             {/* 습기 문제 */}
-            <AccordionItem value="item-7" className="border rounded-lg px-6">
+            <AccordionItem value="item-7" className="bg-white border-0 rounded-2xl px-8 py-2 shadow-lg hover:shadow-xl transition-all duration-300">
               <AccordionTrigger className="text-lg font-semibold hover:no-underline">
                 Q7. 장마철 습기 문제는 없나요?
               </AccordionTrigger>
@@ -128,7 +128,7 @@ export default function SupportPage() {
             </AccordionItem>
 
             {/* 주차 */}
-            <AccordionItem value="item-8" className="border rounded-lg px-6">
+            <AccordionItem value="item-8" className="bg-white border-0 rounded-2xl px-8 py-2 shadow-lg hover:shadow-xl transition-all duration-300">
               <AccordionTrigger className="text-lg font-semibold hover:no-underline">
                 Q8. 물품 보관 후 주차가 가능한가요?
               </AccordionTrigger>
@@ -139,7 +139,7 @@ export default function SupportPage() {
             </AccordionItem>
 
             {/* 오토바이/전동자전거 */}
-            <AccordionItem value="item-9" className="border rounded-lg px-6">
+            <AccordionItem value="item-9" className="bg-white border-0 rounded-2xl px-8 py-2 shadow-lg hover:shadow-xl transition-all duration-300">
               <AccordionTrigger className="text-lg font-semibold hover:no-underline">
                 Q9. 오토바이나 전동자전거도 보관되나요?
               </AccordionTrigger>
@@ -150,7 +150,7 @@ export default function SupportPage() {
             </AccordionItem>
 
             {/* 계약 기간 */}
-            <AccordionItem value="item-10" className="border rounded-lg px-6">
+            <AccordionItem value="item-10" className="bg-white border-0 rounded-2xl px-8 py-2 shadow-lg hover:shadow-xl transition-all duration-300">
               <AccordionTrigger className="text-lg font-semibold hover:no-underline">
                 Q10. 계약 기간은 어떻게 되나요?
               </AccordionTrigger>
@@ -161,7 +161,7 @@ export default function SupportPage() {
             </AccordionItem>
 
             {/* 계약 비용 */}
-            <AccordionItem value="item-11" className="border rounded-lg px-6">
+            <AccordionItem value="item-11" className="bg-white border-0 rounded-2xl px-8 py-2 shadow-lg hover:shadow-xl transition-all duration-300">
               <AccordionTrigger className="text-lg font-semibold hover:no-underline">
                 Q11. 계약 시 필요한 비용은?
               </AccordionTrigger>
@@ -175,7 +175,7 @@ export default function SupportPage() {
             </AccordionItem>
 
             {/* 중도 해약 */}
-            <AccordionItem value="item-12" className="border rounded-lg px-6">
+            <AccordionItem value="item-12" className="bg-white border-0 rounded-2xl px-8 py-2 shadow-lg hover:shadow-xl transition-all duration-300">
               <AccordionTrigger className="text-lg font-semibold hover:no-underline">
                 Q12. 중도 해약 시 위약금이 있나요?
               </AccordionTrigger>
@@ -186,7 +186,7 @@ export default function SupportPage() {
             </AccordionItem>
 
             {/* 계약 서류 */}
-            <AccordionItem value="item-13" className="border rounded-lg px-6">
+            <AccordionItem value="item-13" className="bg-white border-0 rounded-2xl px-8 py-2 shadow-lg hover:shadow-xl transition-all duration-300">
               <AccordionTrigger className="text-lg font-semibold hover:no-underline">
                 Q13. 계약 시 필요한 서류는?
               </AccordionTrigger>
@@ -202,20 +202,20 @@ export default function SupportPage() {
       </section>
 
       {/* 보관 가능/불가 물품 섹션 */}
-      <section className="py-20 bg-muted/50">
+      <section className="py-24 bg-gray-50">
         <div className="container mx-auto px-4">
-          <div className="text-center mb-12">
-            <h2 className="text-3xl font-bold mb-4">보관 가능 물품 안내</h2>
-            <p className="text-muted-foreground">안전한 보관을 위해 일부 물품은 제한될 수 있습니다</p>
+          <div className="text-center mb-16">
+            <h2 className="text-4xl md:text-5xl font-bold mb-6">보관 가능 물품 안내</h2>
+            <p className="text-lg text-gray-600">안전한 보관을 위해 일부 물품은 제한될 수 있습니다</p>
           </div>
 
           <div className="grid md:grid-cols-2 gap-8 max-w-5xl mx-auto">
             {/* 보관 가능 */}
-            <Card className="border-2 border-green-200">
-              <CardContent className="p-8">
-                <div className="flex items-center mb-4">
-                  <div className="w-12 h-12 bg-green-100 rounded-full flex items-center justify-center mr-3">
-                    <svg className="w-6 h-6 text-green-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <Card className="border-0 shadow-lg hover:shadow-xl transition-all duration-300 rounded-2xl">
+              <CardContent className="p-10">
+                <div className="flex items-center mb-6">
+                  <div className="w-16 h-16 bg-green-100 rounded-full flex items-center justify-center mr-4">
+                    <svg className="w-8 h-8 text-green-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M5 13l4 4L19 7" />
                     </svg>
                   </div>
@@ -243,11 +243,11 @@ export default function SupportPage() {
             </Card>
 
             {/* 보관 불가 */}
-            <Card className="border-2 border-red-200">
-              <CardContent className="p-8">
-                <div className="flex items-center mb-4">
-                  <div className="w-12 h-12 bg-red-100 rounded-full flex items-center justify-center mr-3">
-                    <svg className="w-6 h-6 text-red-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <Card className="border-0 shadow-lg hover:shadow-xl transition-all duration-300 rounded-2xl">
+              <CardContent className="p-10">
+                <div className="flex items-center mb-6">
+                  <div className="w-16 h-16 bg-red-100 rounded-full flex items-center justify-center mr-4">
+                    <svg className="w-8 h-8 text-red-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M6 18L18 6M6 6l12 12" />
                     </svg>
                   </div>
@@ -278,16 +278,16 @@ export default function SupportPage() {
       </section>
 
       {/* CTA Section */}
-      <section className="py-20 bg-primary text-primary-foreground">
+      <section className="py-24 bg-gradient-to-br from-gray-900 via-gray-800 to-gray-900 text-white rounded-3xl mx-4 md:mx-8 mb-8">
         <div className="container mx-auto px-4 text-center">
-          <h2 className="text-3xl md:text-4xl font-bold mb-4">
+          <h2 className="text-4xl md:text-5xl font-bold mb-6">
             더 궁금하신 점이 있으신가요?
           </h2>
-          <p className="text-lg mb-8 opacity-90 max-w-2xl mx-auto">
+          <p className="text-xl md:text-2xl mb-12 text-white/80 max-w-2xl mx-auto">
             언제든지 문의해 주시면 친절하게 안내해 드리겠습니다
           </p>
           <Link href="/reservation">
-            <Button size="lg" variant="secondary" className="text-lg">
+            <Button size="lg" className="h-14 px-10 bg-primary hover:bg-primary/90 text-white font-semibold rounded-full text-lg">
               1:1 문의하기
             </Button>
           </Link>
