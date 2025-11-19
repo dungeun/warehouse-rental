@@ -8,16 +8,24 @@ export default function Home() {
     <div className="flex flex-col">
       {/* Hero Section - 쏘카 스타일 */}
       <section className="relative min-h-screen flex items-center justify-center bg-gradient-to-br from-gray-900 via-gray-800 to-gray-900 overflow-hidden">
-        {/* 배경 이미지 효과 */}
-        <div className="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?w=1920&q=80')] bg-cover bg-center opacity-30" />
-        <div className="absolute inset-0 bg-gradient-to-b from-transparent via-gray-900/50 to-gray-900" />
+        {/* 배경 영상 - 유튜브 */}
+        <div className="absolute inset-0 w-full h-full opacity-70 pointer-events-none overflow-hidden">
+          <iframe
+            className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[100vw] h-[56.25vw] min-h-[100vh] min-w-[177.77vh] scale-[1.1]"
+            src="https://www.youtube.com/embed/rdLAdWaRyYE?autoplay=1&mute=1&loop=1&playlist=rdLAdWaRyYE&controls=0&showinfo=0&rel=0&modestbranding=1&playsinline=1&vq=hd1080"
+            title="Background Video"
+            allow="autoplay; encrypted-media"
+            allowFullScreen
+          />
+        </div>
+        <div className="absolute inset-0 bg-gradient-to-b from-transparent via-gray-900/20 to-gray-900/50" />
 
         <div className="container relative z-10 mx-auto px-4 text-center py-32">
           <h1 className="text-5xl md:text-7xl lg:text-8xl font-bold tracking-tight mb-8 text-white">
             Lifetime Storage
           </h1>
           <p className="text-xl md:text-2xl lg:text-3xl text-white/90 mb-12 max-w-3xl mx-auto font-light">
-            라이프타임 스토리지 플랫폼, 다락방창고
+            라이프타임 창고형 스토리지 플랫폼, 다락방창고
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link href="/reservation">
@@ -124,8 +132,18 @@ export default function Home() {
       </section>
 
       {/* Storage Types Section - 쏘카 스타일 실외형 */}
-      <section className="py-24 bg-gradient-to-br from-gray-900 via-gray-800 to-gray-900 text-white">
-        <div className="container mx-auto px-4">
+      <section className="relative py-24 text-white overflow-hidden">
+        {/* 배경 이미지 */}
+        <div className="absolute inset-0">
+          <img
+            src="/images/darack_banner.png"
+            alt="보관 공간"
+            className="w-full h-full object-cover"
+          />
+          <div className="absolute inset-0 bg-gradient-to-br from-gray-900/85 via-gray-800/80 to-gray-900/85" />
+        </div>
+
+        <div className="container mx-auto px-4 relative z-10">
           <div className="text-center mb-16">
             <h2 className="text-4xl md:text-5xl font-bold mb-6">
               나만의 보관 공간
@@ -137,9 +155,6 @@ export default function Home() {
 
           <div className="max-w-4xl mx-auto">
             <div className="bg-white/10 backdrop-blur-md rounded-3xl p-10 md:p-12 hover:bg-white/15 transition-all duration-300">
-              <div className="inline-block bg-primary px-6 py-2 rounded-full text-white font-semibold mb-6">
-                실외형
-              </div>
               <h3 className="text-3xl md:text-4xl font-bold mb-4">실외형 보관창고</h3>
               <p className="text-xl text-white/90 mb-8">도심 속 나대지에 위치한 경제적인 보관 공간</p>
 
@@ -200,97 +215,98 @@ export default function Home() {
             </p>
           </div>
 
-          <div className="grid md:grid-cols-3 gap-8">
+          <div className="grid md:grid-cols-3 gap-6">
             {/* 개인 고객 */}
-            <div className="bg-gray-50 rounded-2xl p-8 hover:shadow-xl transition-all duration-300 hover:-translate-y-1">
-              <div className="w-16 h-16 bg-primary/10 rounded-2xl flex items-center justify-center mb-6">
-                <svg className="w-8 h-8 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z" />
-                </svg>
+            <div className="group relative rounded-3xl overflow-hidden bg-gray-900 h-[500px] cursor-pointer">
+              <img
+                src="/images/use-cases/darack_personal.jpg"
+                alt="개인 고객"
+                className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
+              />
+              <div className="absolute inset-0 bg-gradient-to-b from-black/70 via-black/30 to-transparent" />
+
+              <div className="absolute top-8 left-8 right-8">
+                <h3 className="text-3xl font-bold text-white mb-3">개인 고객</h3>
+                <p className="text-white/90 text-sm leading-relaxed">
+                  계절용 짐부터 취미용품 보관, 이사준비까지 원하는 만큼 경제적인 서비스
+                </p>
               </div>
-              <h3 className="text-2xl font-bold mb-6">개인 고객</h3>
-              <ul className="space-y-3 text-gray-700">
-                <li className="flex items-start">
-                  <span className="text-primary mr-2">•</span>
-                  <span>계절용품 보관 (겨울옷, 캠핑용품 등)</span>
-                </li>
-                <li className="flex items-start">
-                  <span className="text-primary mr-2">•</span>
-                  <span>이사 시 짐 임시 보관</span>
-                </li>
-                <li className="flex items-start">
-                  <span className="text-primary mr-2">•</span>
-                  <span>취미용품 보관 (자전거, 골프채 등)</span>
-                </li>
-                <li className="flex items-start">
-                  <span className="text-primary mr-2">•</span>
-                  <span>유학/군 입대 시 짐 보관</span>
-                </li>
-              </ul>
+
+              <div className="absolute bottom-8 right-8">
+                <div className="w-12 h-12 bg-white/20 backdrop-blur-sm rounded-full flex items-center justify-center group-hover:bg-white transition-all duration-300">
+                  <svg className="w-6 h-6 text-white group-hover:text-primary transition-colors duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
+                  </svg>
+                </div>
+              </div>
             </div>
 
             {/* 가정 고객 */}
-            <div className="bg-gray-50 rounded-2xl p-8 hover:shadow-xl transition-all duration-300 hover:-translate-y-1">
-              <div className="w-16 h-16 bg-primary/10 rounded-2xl flex items-center justify-center mb-6">
-                <svg className="w-8 h-8 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6" />
-                </svg>
+            <div className="group relative rounded-3xl overflow-hidden bg-gray-900 h-[500px] cursor-pointer">
+              <img
+                src="/images/use-cases/darack_house.png"
+                alt="가정 고객"
+                className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
+              />
+              <div className="absolute inset-0 bg-gradient-to-b from-black/70 via-black/30 to-transparent" />
+
+              <div className="absolute top-8 left-8 right-8">
+                <h3 className="text-3xl font-bold text-white mb-3">가정 고객</h3>
+                <p className="text-white/90 text-sm leading-relaxed">
+                  좁은 집의 공간 확보, 인테리어·아이용품 임시 보관까지 여유로운 홈 스토리지 서비스
+                </p>
               </div>
-              <h3 className="text-2xl font-bold mb-6">가정 고객</h3>
-              <ul className="space-y-3 text-gray-700">
-                <li className="flex items-start">
-                  <span className="text-primary mr-2">•</span>
-                  <span>인테리어 시 짐 임시 보관</span>
-                </li>
-                <li className="flex items-start">
-                  <span className="text-primary mr-2">•</span>
-                  <span>좁은 집에서 공간 확보</span>
-                </li>
-                <li className="flex items-start">
-                  <span className="text-primary mr-2">•</span>
-                  <span>아이 물품 정리 보관</span>
-                </li>
-                <li className="flex items-start">
-                  <span className="text-primary mr-2">•</span>
-                  <span>부모님 유품 보관</span>
-                </li>
-              </ul>
+
+              <div className="absolute bottom-8 right-8">
+                <div className="w-12 h-12 bg-white/20 backdrop-blur-sm rounded-full flex items-center justify-center group-hover:bg-white transition-all duration-300">
+                  <svg className="w-6 h-6 text-white group-hover:text-primary transition-colors duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
+                  </svg>
+                </div>
+              </div>
             </div>
 
             {/* 기업 고객 */}
-            <div className="bg-gray-50 rounded-2xl p-8 hover:shadow-xl transition-all duration-300 hover:-translate-y-1">
-              <div className="w-16 h-16 bg-primary/10 rounded-2xl flex items-center justify-center mb-6">
-                <svg className="w-8 h-8 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4" />
-                </svg>
+            <div className="group relative rounded-3xl overflow-hidden bg-gray-900 h-[500px] cursor-pointer">
+              <img
+                src="/images/use-cases/darack_office.png"
+                alt="기업 고객"
+                className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
+              />
+              <div className="absolute inset-0 bg-gradient-to-b from-black/70 via-black/30 to-transparent" />
+
+              <div className="absolute top-8 left-8 right-8">
+                <h3 className="text-3xl font-bold text-white mb-3">기업 고객</h3>
+                <p className="text-white/90 text-sm leading-relaxed">
+                  사무용품·재고부터 계절상품, 공구·장비까지 대량 보관을 위한 비즈니스 스토리지 서비스
+                </p>
               </div>
-              <h3 className="text-2xl font-bold mb-6">기업 고객</h3>
-              <ul className="space-y-3 text-gray-700">
-                <li className="flex items-start">
-                  <span className="text-primary mr-2">•</span>
-                  <span>사무용품 및 재고 보관</span>
-                </li>
-                <li className="flex items-start">
-                  <span className="text-primary mr-2">•</span>
-                  <span>계절 상품 보관</span>
-                </li>
-                <li className="flex items-start">
-                  <span className="text-primary mr-2">•</span>
-                  <span>중요 서류 보관</span>
-                </li>
-                <li className="flex items-start">
-                  <span className="text-primary mr-2">•</span>
-                  <span>건설 장비 및 공구 보관</span>
-                </li>
-              </ul>
+
+              <div className="absolute bottom-8 right-8">
+                <div className="w-12 h-12 bg-white/20 backdrop-blur-sm rounded-full flex items-center justify-center group-hover:bg-white transition-all duration-300">
+                  <svg className="w-6 h-6 text-white group-hover:text-primary transition-colors duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
+                  </svg>
+                </div>
+              </div>
             </div>
           </div>
         </div>
       </section>
 
       {/* CTA Section - 쏘카 스타일 */}
-      <section className="py-24 bg-gradient-to-br from-gray-900 via-gray-800 to-gray-900 text-white">
-        <div className="container mx-auto px-4 text-center">
+      <section className="relative py-32 text-white overflow-hidden">
+        {/* 배경 이미지 */}
+        <div className="absolute inset-0">
+          <img
+            src="/images/darack_lastbanner.jpg"
+            alt="지금 시작하세요"
+            className="w-full h-full object-cover object-bottom"
+          />
+          <div className="absolute inset-0 bg-gradient-to-br from-gray-900/85 via-gray-800/80 to-gray-900/85" />
+        </div>
+
+        <div className="container mx-auto px-4 text-center relative z-10">
           <h2 className="text-4xl md:text-5xl font-bold mb-6">
             지금 바로 시작하세요
           </h2>

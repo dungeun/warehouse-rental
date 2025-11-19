@@ -18,7 +18,7 @@ type PublicSettings = {
 
 export default function Footer() {
   const [settings, setSettings] = useState<PublicSettings>({
-    siteName: '창고 임대 서비스',
+    siteName: '다락방창고',
     siteDescription: null,
     logoUrl: null,
     contactEmail: null,
@@ -36,7 +36,12 @@ export default function Footer() {
         const response = await fetch('/api/settings/public')
         if (response.ok) {
           const data = await response.json()
-          setSettings(data)
+          // 사이트명만 덮어쓰지 않고 나머지만 업데이트
+          setSettings(prev => ({
+            ...prev,
+            ...data,
+            siteName: '다락방창고', // 항상 다락방창고로 유지
+          }))
         }
       } catch (error) {
         console.error('Failed to fetch site settings:', error)
@@ -114,8 +119,8 @@ export default function Footer() {
             <h3 className="text-white text-lg font-semibold mb-6">바로가기</h3>
             <ul className="space-y-3 text-sm">
               <li>
-                <Link href="/storage-units" className="hover:text-white transition">
-                  지점/요금
+                <Link href="/storage-sizes" className="hover:text-white transition">
+                  보관 사이즈
                 </Link>
               </li>
               <li>
@@ -124,8 +129,8 @@ export default function Footer() {
                 </Link>
               </li>
               <li>
-                <Link href="/company" className="hover:text-white transition">
-                  회사소개
+                <Link href="/support" className="hover:text-white transition">
+                  고객지원
                 </Link>
               </li>
               <li>
@@ -165,8 +170,10 @@ export default function Footer() {
           <div>
             <h3 className="text-white text-lg font-semibold mb-6">사업자정보</h3>
             <ul className="space-y-3 text-sm">
-              <li>상호: {settings.siteName}</li>
-              {settings.address && <li>주소: {settings.address}</li>}
+              <li>상호: 다락방창고</li>
+              <li>대표자: 사대성</li>
+              <li>이메일: sasa1447@naver.com</li>
+              <li>연락처: 010-5415-2627</li>
             </ul>
           </div>
         </div>

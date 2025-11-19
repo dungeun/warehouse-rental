@@ -122,3 +122,28 @@
     @apply bg-background text-foreground;
   }
 }
+
+/* Swiper 커스텀 스타일 */
+.swiper-button-next,
+.swiper-button-prev {
+  display: none !important;
+}
+
+.swiper-pagination {
+  position: relative !important;
+  margin-top: 32px !important;
+  bottom: 0 !important;
+}
+
+.swiper-pagination-bullet {
+  background: oklch(0.58 0.19 245) !important;
+  width: 12px !important;
+  height: 12px !important;
+  opacity: 0.3 !important;
+}
+
+.swiper-pagination-bullet-active {
+  opacity: 1 !important;
+  width: 32px !important;
+  border-radius: 6px !important;
+}

@@ -2,207 +2,18 @@ import { Card, CardContent } from "@/components/ui/card"
 import { Button } from "@/components/ui/button"
 import { PageHero } from "@/components/ui/page-hero"
 import Link from "next/link"
-import {
-  Accordion,
-  AccordionContent,
-  AccordionItem,
-  AccordionTrigger,
-} from "@/components/ui/accordion"
 
 export default function SupportPage() {
   return (
     <div className="flex flex-col">
       <PageHero
         badge="고객 지원"
-        title="자주 묻는 질문"
-        subtitle="다락방창고 이용에 대해 궁금한 점을 확인하세요. 언제든지 문의해 주세요"
+        title="고객지원"
+        subtitle="다락방창고 이용에 대해 궁금한 점을 확인하세요"
       />
 
-      {/* FAQ Section */}
-      <section className="py-24">
-        <div className="container mx-auto px-4 max-w-4xl">
-          <Accordion type="single" collapsible className="space-y-6">
-            {/* 보안 문제 */}
-            <AccordionItem value="item-1" className="bg-white border-0 rounded-2xl px-8 py-2 shadow-lg hover:shadow-xl transition-all duration-300">
-              <AccordionTrigger className="text-lg font-semibold hover:no-underline">
-                Q1. 보안은 어떻게 관리되나요?
-              </AccordionTrigger>
-              <AccordionContent className="text-muted-foreground space-y-2">
-                <p>다락방창고는 3중 보안 시스템으로 고객님의 소중한 물품을 안전하게 보관합니다:</p>
-                <ul className="list-disc list-inside space-y-1 ml-2">
-                  <li>24시간 CCTV 녹화 및 모니터링</li>
-                  <li>고객 전용 출입 통제 시스템 (개별 출입카드)</li>
-                  <li>각 보관함마다 개별 잠금장치</li>
-                  <li>SECOM/ADT 연동 보안 시스템</li>
-                </ul>
-              </AccordionContent>
-            </AccordionItem>
-
-            {/* 입출고 */}
-            <AccordionItem value="item-2" className="bg-white border-0 rounded-2xl px-8 py-2 shadow-lg hover:shadow-xl transition-all duration-300">
-              <AccordionTrigger className="text-lg font-semibold hover:no-underline">
-                Q2. 물품 입출고는 어떻게 하나요?
-              </AccordionTrigger>
-              <AccordionContent className="text-muted-foreground">
-                <p>24시간 언제든지 자유롭게 이용 가능합니다. 개인 출입카드로 출입하시면 됩니다.</p>
-                <p className="mt-2">입출고 시 무료 주차가 가능하며, 대형 물품 운반을 위한 카트도 무료로 제공됩니다.</p>
-              </AccordionContent>
-            </AccordionItem>
-
-            {/* 추천 보관 물품 */}
-            <AccordionItem value="item-3" className="bg-white border-0 rounded-2xl px-8 py-2 shadow-lg hover:shadow-xl transition-all duration-300">
-              <AccordionTrigger className="text-lg font-semibold hover:no-underline">
-                Q3. 어떤 물품을 보관하면 좋나요?
-              </AccordionTrigger>
-              <AccordionContent className="text-muted-foreground">
-                <div className="space-y-3">
-                  <div>
-                    <p className="font-medium text-foreground mb-1">✓ 보관 가능 물품</p>
-                    <ul className="list-disc list-inside ml-2 space-y-1">
-                      <li>가정용품: 가구, 가전제품, 의류, 침구류</li>
-                      <li>취미용품: 자전거, 골프채, 캠핑장비, 낚시용품</li>
-                      <li>사무용품: 서류, 재고, 비품</li>
-                      <li>계절용품: 겨울옷, 히터, 선풍기 등</li>
-                    </ul>
-                  </div>
-                  <div>
-                    <p className="font-medium text-destructive mb-1">✗ 보관 불가 물품</p>
-                    <ul className="list-disc list-inside ml-2 space-y-1">
-                      <li>현금, 귀금속, 유가증권 등 고가 물품</li>
-                      <li>휘발성, 폭발성 물질</li>
-                      <li>동식물 및 부패하기 쉬운 물품</li>
-                      <li>불법 물품 및 위험물</li>
-                    </ul>
-                  </div>
-                </div>
-              </AccordionContent>
-            </AccordionItem>
-
-            {/* 상담 및 견적 */}
-            <AccordionItem value="item-4" className="bg-white border-0 rounded-2xl px-8 py-2 shadow-lg hover:shadow-xl transition-all duration-300">
-              <AccordionTrigger className="text-lg font-semibold hover:no-underline">
-                Q4. 상담 및 견적은 어떻게 받나요?
-              </AccordionTrigger>
-              <AccordionContent className="text-muted-foreground">
-                <p>온라인 예약 문의를 통해 상담 신청하시면, 담당자가 24시간 내에 연락드립니다.</p>
-                <p className="mt-2">현장 방문 상담도 가능하며, 사전 예약 시 더욱 신속한 상담이 가능합니다.</p>
-                <Link href="/reservation" className="inline-block mt-3">
-                  <Button variant="link" className="px-0">
-                    예약 문의하기 →
-                  </Button>
-                </Link>
-              </AccordionContent>
-            </AccordionItem>
-
-            {/* 현장 견학 */}
-            <AccordionItem value="item-5" className="bg-white border-0 rounded-2xl px-8 py-2 shadow-lg hover:shadow-xl transition-all duration-300">
-              <AccordionTrigger className="text-lg font-semibold hover:no-underline">
-                Q5. 현장 견학은 가능한가요?
-              </AccordionTrigger>
-              <AccordionContent className="text-muted-foreground">
-                <p>네, 가능합니다. 사전 예약 후 방문하시면 실제 보관 공간을 둘러보실 수 있습니다.</p>
-                <p className="mt-2">영업시간: 평일 09:00 ~ 18:00 (토요일 예약제 운영)</p>
-              </AccordionContent>
-            </AccordionItem>
-
-            {/* 온도 관리 */}
-            <AccordionItem value="item-6" className="bg-white border-0 rounded-2xl px-8 py-2 shadow-lg hover:shadow-xl transition-all duration-300">
-              <AccordionTrigger className="text-lg font-semibold hover:no-underline">
-                Q6. 여름철 온도 관리는 어떻게 되나요?
-              </AccordionTrigger>
-              <AccordionContent className="text-muted-foreground">
-                <p>실내형 창고는 항온항습 시설로 연중 쾌적한 온도(20~25℃)와 습도(40~60%)를 유지합니다.</p>
-                <p className="mt-2">실외형 창고는 단열재와 개별 환기구로 고온을 방지하며, 직사광선을 차단하는 구조입니다.</p>
-              </AccordionContent>
-            </AccordionItem>
-
-            {/* 습기 문제 */}
-            <AccordionItem value="item-7" className="bg-white border-0 rounded-2xl px-8 py-2 shadow-lg hover:shadow-xl transition-all duration-300">
-              <AccordionTrigger className="text-lg font-semibold hover:no-underline">
-                Q7. 장마철 습기 문제는 없나요?
-              </AccordionTrigger>
-              <AccordionContent className="text-muted-foreground">
-                <p>실내형: 항습 시설로 습도를 자동 조절하여 곰팡이나 결로 걱정이 없습니다.</p>
-                <p className="mt-2">실외형: 개별 환기구와 단열재로 결로를 방지하며, 바닥이 지면과 분리되어 습기로부터 보호됩니다.</p>
-              </AccordionContent>
-            </AccordionItem>
-
-            {/* 주차 */}
-            <AccordionItem value="item-8" className="bg-white border-0 rounded-2xl px-8 py-2 shadow-lg hover:shadow-xl transition-all duration-300">
-              <AccordionTrigger className="text-lg font-semibold hover:no-underline">
-                Q8. 물품 보관 후 주차가 가능한가요?
-              </AccordionTrigger>
-              <AccordionContent className="text-muted-foreground">
-                <p>입출고 시에만 무료 주차가 가능합니다. 장기 주차는 불가능합니다.</p>
-                <p className="mt-2">물품을 싣고 내리는 동안 충분한 시간을 드리고 있으니 여유있게 이용하세요.</p>
-              </AccordionContent>
-            </AccordionItem>
-
-            {/* 오토바이/전동자전거 */}
-            <AccordionItem value="item-9" className="bg-white border-0 rounded-2xl px-8 py-2 shadow-lg hover:shadow-xl transition-all duration-300">
-              <AccordionTrigger className="text-lg font-semibold hover:no-underline">
-                Q9. 오토바이나 전동자전거도 보관되나요?
-              </AccordionTrigger>
-              <AccordionContent className="text-muted-foreground">
-                <p>엔진이 구동되는 오토바이와 전동자전거는 안전상의 이유로 보관이 불가능합니다.</p>
-                <p className="mt-2">일반 자전거는 보관 가능합니다.</p>
-              </AccordionContent>
-            </AccordionItem>
-
-            {/* 계약 기간 */}
-            <AccordionItem value="item-10" className="bg-white border-0 rounded-2xl px-8 py-2 shadow-lg hover:shadow-xl transition-all duration-300">
-              <AccordionTrigger className="text-lg font-semibold hover:no-underline">
-                Q10. 계약 기간은 어떻게 되나요?
-              </AccordionTrigger>
-              <AccordionContent className="text-muted-foreground">
-                <p>최소 1개월 단위로 계약 가능하며, 자동 연장됩니다.</p>
-                <p className="mt-2">장기 계약 시 할인 혜택이 있으며, 3개월 이상 계약 시 추가 할인이 적용됩니다.</p>
-              </AccordionContent>
-            </AccordionItem>
-
-            {/* 계약 비용 */}
-            <AccordionItem value="item-11" className="bg-white border-0 rounded-2xl px-8 py-2 shadow-lg hover:shadow-xl transition-all duration-300">
-              <AccordionTrigger className="text-lg font-semibold hover:no-underline">
-                Q11. 계약 시 필요한 비용은?
-              </AccordionTrigger>
-              <AccordionContent className="text-muted-foreground">
-                <ul className="space-y-2">
-                  <li>• 보증금: 월 이용료의 100% (계약 종료 시 전액 환불)</li>
-                  <li>• 첫 달 이용료</li>
-                  <li>• 관리비: 월 이용료에 포함</li>
-                </ul>
-              </AccordionContent>
-            </AccordionItem>
-
-            {/* 중도 해약 */}
-            <AccordionItem value="item-12" className="bg-white border-0 rounded-2xl px-8 py-2 shadow-lg hover:shadow-xl transition-all duration-300">
-              <AccordionTrigger className="text-lg font-semibold hover:no-underline">
-                Q12. 중도 해약 시 위약금이 있나요?
-              </AccordionTrigger>
-              <AccordionContent className="text-muted-foreground">
-                <p>위약금은 없습니다. 단, 해지 희망일 7일 전에 미리 알려주셔야 합니다.</p>
-                <p className="mt-2">남은 기간에 대한 이용료는 일할 계산하여 환불해 드립니다.</p>
-              </AccordionContent>
-            </AccordionItem>
-
-            {/* 계약 서류 */}
-            <AccordionItem value="item-13" className="bg-white border-0 rounded-2xl px-8 py-2 shadow-lg hover:shadow-xl transition-all duration-300">
-              <AccordionTrigger className="text-lg font-semibold hover:no-underline">
-                Q13. 계약 시 필요한 서류는?
-              </AccordionTrigger>
-              <AccordionContent className="text-muted-foreground">
-                <ul className="space-y-1">
-                  <li>• 개인: 신분증 (주민등록증, 운전면허증)</li>
-                  <li>• 법인: 사업자등록증, 법인인감증명서, 대표자 신분증</li>
-                </ul>
-              </AccordionContent>
-            </AccordionItem>
-          </Accordion>
-        </div>
-      </section>
-
       {/* 보관 가능/불가 물품 섹션 */}
-      <section className="py-24 bg-gray-50">
+      <section className="py-24 bg-white">
         <div className="container mx-auto px-4">
           <div className="text-center mb-16">
             <h2 className="text-4xl md:text-5xl font-bold mb-6">보관 가능 물품 안내</h2>
@@ -277,9 +88,90 @@ export default function SupportPage() {
         </div>
       </section>
 
+      {/* Location Section */}
+      <section className="py-24 bg-white">
+        <div className="container mx-auto px-4">
+          <div className="max-w-7xl mx-auto">
+            <h2 className="text-4xl md:text-5xl font-bold text-gray-900 mb-16 text-center">
+              오시는 길
+            </h2>
+            <div className="grid md:grid-cols-2 gap-12 items-stretch">
+              {/* 지도 */}
+              <div className="rounded-2xl overflow-hidden">
+                <iframe
+                  src="https://www.google.com/maps?q=서울특별시+서초구+방배동+511-36&output=embed"
+                  width="100%"
+                  height="100%"
+                  className="min-h-[500px] md:min-h-[600px]"
+                  style={{ border: 0 }}
+                  allowFullScreen
+                  loading="lazy"
+                  referrerPolicy="no-referrer-when-downgrade"
+                  title="찾아오시는 길"
+                />
+              </div>
+
+              {/* 방문 안내 */}
+              <div className="space-y-8">
+                <div>
+                  <h3 className="text-2xl font-bold text-gray-900 mb-4">📍 주소</h3>
+                  <p className="text-lg text-gray-700">서울특별시 서초구 방배동 511-36</p>
+                </div>
+
+                <div>
+                  <h3 className="text-2xl font-bold text-gray-900 mb-4">🚗 자차 방문</h3>
+                  <ul className="space-y-3 text-gray-700">
+                    <li className="flex items-start">
+                      <span className="text-primary mr-2 font-bold">•</span>
+                      <span>남부순환로 방배역 방면 이용</span>
+                    </li>
+                    <li className="flex items-start">
+                      <span className="text-primary mr-2 font-bold">•</span>
+                      <span>대형 차량 진입 가능</span>
+                    </li>
+                  </ul>
+                </div>
+
+                <div>
+                  <h3 className="text-2xl font-bold text-gray-900 mb-4">🚇 대중교통</h3>
+                  <ul className="space-y-3 text-gray-700">
+                    <li className="flex items-start">
+                      <span className="text-primary mr-2 font-bold">•</span>
+                      <span>지하철 7호선 방배역 하차 후 도보 10분</span>
+                    </li>
+                    <li className="flex items-start">
+                      <span className="text-primary mr-2 font-bold">•</span>
+                      <span>버스 정류장에서 도보 5분 거리</span>
+                    </li>
+                  </ul>
+                </div>
+
+                <div className="bg-blue-50 p-6 rounded-xl">
+                  <h3 className="text-xl font-bold text-gray-900 mb-3">⏰ 운영 시간</h3>
+                  <p className="text-gray-700 mb-2">24시간 무인 운영 시스템</p>
+                  <p className="text-sm text-gray-600 mb-4">스마트 출입증으로 언제든지 방문 가능합니다</p>
+                  <div className="pt-4 border-t border-blue-200">
+                    <p className="text-sm text-gray-600 mb-1">📞 문의 전화</p>
+                    <p className="text-lg font-semibold text-gray-900">010-5415-2627</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* CTA Section */}
-      <section className="py-24 bg-gradient-to-br from-gray-900 via-gray-800 to-gray-900 text-white rounded-3xl mx-4 md:mx-8 mb-8">
-        <div className="container mx-auto px-4 text-center">
+      <section className="relative py-24 text-white overflow-hidden">
+        <div className="absolute inset-0">
+          <img
+            src="/images/use-cases/darack_house.png"
+            alt="문의하기"
+            className="w-full h-full object-cover"
+          />
+          <div className="absolute inset-0 bg-gradient-to-br from-gray-900/85 via-gray-800/80 to-gray-900/85" />
+        </div>
+        <div className="container mx-auto px-4 text-center relative z-10">
           <h2 className="text-4xl md:text-5xl font-bold mb-6">
             더 궁금하신 점이 있으신가요?
           </h2>

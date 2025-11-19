@@ -43,7 +43,7 @@ export default function Header() {
       <nav className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center h-20">
           {/* Logo */}
-          <Link href="/" className="flex items-center">
+          <Link href="/" className="flex items-center group">
             {settings.logoUrl ? (
               <img
                 src={settings.logoUrl}
@@ -51,9 +51,14 @@ export default function Header() {
                 className="h-12 object-contain"
               />
             ) : (
-              <span className="text-2xl md:text-3xl font-bold text-primary hover:text-primary/80 transition">
-                {settings.siteName}
-              </span>
+              <div className="flex items-center gap-1">
+                <span className="text-2xl font-bold text-primary">
+                  다락방
+                </span>
+                <span className="text-2xl font-bold text-gray-900">
+                  창고
+                </span>
+              </div>
             )}
           </Link>
 
@@ -70,9 +75,6 @@ export default function Header() {
             </Link>
             <Link href="/support" className="text-gray-800 hover:text-primary transition-colors font-medium">
               고객 지원
-            </Link>
-            <Link href="/company" className="text-gray-800 hover:text-primary transition-colors font-medium">
-              회사 소개
             </Link>
             <Link href="/franchise" className="text-gray-800 hover:text-primary transition-colors font-medium">
               창업 문의
@@ -162,13 +164,6 @@ export default function Header() {
               onClick={() => setIsMenuOpen(false)}
             >
               고객 지원
-            </Link>
-            <Link
-              href="/company"
-              className="block px-4 py-2 text-gray-700 hover:bg-gray-100 rounded font-medium"
-              onClick={() => setIsMenuOpen(false)}
-            >
-              회사 소개
             </Link>
             <Link
               href="/franchise"

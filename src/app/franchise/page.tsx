@@ -1,38 +1,20 @@
 import { Card, CardContent } from "@/components/ui/card"
 import { Badge } from "@/components/ui/badge"
 import { Button } from "@/components/ui/button"
+import { PageHero } from "@/components/ui/page-hero"
 import Link from "next/link"
 
 export default function FranchisePage() {
   return (
     <div className="flex flex-col min-h-screen">
-      {/* Hero Section */}
-      <section className="relative min-h-[500px] flex items-center justify-center bg-gradient-to-br from-gray-900 via-gray-800 to-gray-900 text-white py-24">
-        <div className="absolute inset-0 bg-gradient-to-b from-transparent via-gray-900/50 to-gray-900" />
-        <div className="container mx-auto px-4 relative z-10">
-          <div className="max-w-3xl mx-auto text-center">
-            <Badge className="mb-6 text-sm px-6 py-2 bg-primary hover:bg-primary/90 text-white border-0">창업 안내</Badge>
-            <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold tracking-tight mb-6">
-              다락방창고와 함께
-              <br />
-              안정적인 수익을 만드세요
-            </h1>
-            <p className="text-lg md:text-xl text-white/80 max-w-3xl mx-auto leading-relaxed mb-8">
-              10~20년 장기적으로 운영 가능한 셀프스토리지 사업
-              <br />
-              토지와 건물이 있다면 지금 바로 시작하세요
-            </p>
-            <Link href="/reservation">
-              <Button size="lg" className="text-lg h-14 px-10 bg-primary hover:bg-primary/90 text-white font-semibold rounded-full">
-                창업 상담 신청
-              </Button>
-            </Link>
-          </div>
-        </div>
-      </section>
+      <PageHero
+        badge="창업 안내"
+        title="창업 안내"
+        subtitle="셀프스토리지 사업으로 안정적인 수익을 만들어보세요"
+      />
 
       {/* 추천 대상 */}
-      <section className="py-24">
+      <section className="py-24 bg-white">
         <div className="container mx-auto px-4">
           <div className="text-center mb-16">
             <h2 className="text-4xl md:text-5xl font-bold mb-6">
@@ -112,7 +94,7 @@ export default function FranchisePage() {
       </section>
 
       {/* 사업 유형 */}
-      <section className="py-24 bg-gray-50">
+      <section className="py-24 bg-white">
         <div className="container mx-auto px-4">
           <div className="text-center mb-16">
             <h2 className="text-4xl md:text-5xl font-bold mb-6">
@@ -228,11 +210,11 @@ export default function FranchisePage() {
       </section>
 
       {/* 투자형 보관컨테이너 */}
-      <section className="py-24">
+      <section className="py-24 bg-white">
         <div className="container mx-auto px-4 max-w-4xl">
-          <Card className="border-0 shadow-lg rounded-2xl bg-gradient-to-br from-amber-50 to-orange-50">
+          <Card className="border-0 shadow-lg rounded-2xl bg-gradient-to-br from-blue-50 to-indigo-50">
             <CardContent className="p-12 md:p-16">
-              <Badge className="mb-6 bg-amber-500 hover:bg-amber-600 text-white px-6 py-2 border-0">특별 프로그램</Badge>
+              <Badge className="mb-6 bg-primary hover:bg-primary/90 text-white px-6 py-2 border-0">특별 프로그램</Badge>
               <h2 className="text-4xl md:text-5xl font-bold mb-6">투자형 보관컨테이너</h2>
               <p className="text-lg md:text-xl text-gray-600 mb-8">
                 천만원으로 시작하는 새로운 부동산 비즈니스
@@ -290,7 +272,7 @@ export default function FranchisePage() {
                   </div>
                 </div>
 
-                <div className="bg-amber-500 text-white rounded-lg p-6 text-center">
+                <div className="bg-primary text-white rounded-lg p-6 text-center">
                   <p className="text-sm mb-2">매월 받는 고정 수익 (예시)</p>
                   <p className="text-4xl font-bold mb-1">약 15만원</p>
                   <p className="text-sm opacity-90">1천만원 투자 시 연 10% 기준</p>
@@ -302,7 +284,7 @@ export default function FranchisePage() {
       </section>
 
       {/* 창업 컨설팅 절차 */}
-      <section className="py-24 bg-gray-50">
+      <section className="py-24 bg-white">
         <div className="container mx-auto px-4">
           <div className="text-center mb-16">
             <h2 className="text-4xl md:text-5xl font-bold mb-6">
@@ -322,7 +304,7 @@ export default function FranchisePage() {
                 { step: '4', title: '계약 및 오픈', desc: '계약 체결 후 시공 및 운영 교육' }
               ].map((item, index) => (
                 <div key={index} className="text-center">
-                  <div className="w-20 h-20 bg-primary text-white rounded-full flex items-center justify-center text-3xl font-bold mx-auto mb-6">
+                  <div className="w-14 h-14 bg-primary text-white rounded-full flex items-center justify-center text-2xl font-bold mx-auto mb-6">
                     {item.step}
                   </div>
                   <h3 className="text-xl font-bold mb-3">{item.title}</h3>
@@ -334,8 +316,8 @@ export default function FranchisePage() {
             <Card className="mt-16 border-0 shadow-lg rounded-2xl">
               <CardContent className="p-8">
                 <div className="flex items-start">
-                  <div className="w-12 h-12 bg-amber-100 rounded-full flex items-center justify-center mr-4 flex-shrink-0">
-                    <svg className="w-6 h-6 text-amber-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <div className="w-12 h-12 bg-blue-100 rounded-full flex items-center justify-center mr-4 flex-shrink-0">
+                    <svg className="w-6 h-6 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
                     </svg>
                   </div>
@@ -354,8 +336,16 @@ export default function FranchisePage() {
       </section>
 
       {/* CTA Section */}
-      <section className="py-24 bg-gradient-to-br from-gray-900 via-gray-800 to-gray-900 text-white">
-        <div className="container mx-auto px-4 text-center">
+      <section className="relative py-24 text-white overflow-hidden">
+        <div className="absolute inset-0">
+          <img
+            src="/images/use-cases/darack_office.png"
+            alt="창업 문의"
+            className="w-full h-full object-cover"
+          />
+          <div className="absolute inset-0 bg-gradient-to-br from-gray-900/85 via-gray-800/80 to-gray-900/85" />
+        </div>
+        <div className="container mx-auto px-4 text-center relative z-10">
           <h2 className="text-4xl md:text-5xl font-bold mb-6">
             다락방창고와 함께 시작하세요
           </h2>
