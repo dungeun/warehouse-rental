@@ -31,9 +31,8 @@ services:
         condition: service_healthy
     environment:
       # Database
-      # Using host.containers.internal to access postgres via host's exposed port 5436
-      # This is stable and doesn't change on container restart
-      DATABASE_URL: postgresql://${POSTGRES_USER:-warehouseuser}:${POSTGRES_PASSWORD:-warehouse2024!}@host.containers.internal:5436/${POSTGRES_DB:-warehouse_rental}?schema=public
+      # Using postgres service name for internal network communication
+      DATABASE_URL: postgresql://${POSTGRES_USER:-warehouseuser}:${POSTGRES_PASSWORD:-warehouse2024!}@postgres:5432/${POSTGRES_DB:-warehouse_rental}?schema=public
 
       # NextAuth
       NEXTAUTH_URL: ${NEXTAUTH_URL:-http://141.164.60.51:3000}
